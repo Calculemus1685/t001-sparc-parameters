@@ -1,0 +1,208 @@
+{
+  "probe_galaxy": "CamB",
+  "premises_source": {
+    "cite": "Lelli, McGaugh & Schombert 2016, AJ 152, 157",
+    "doi": "10.3847/0004-6256/152/6/157",
+    "arxiv": "1606.09251",
+    "retrieved": "2026-08-20",
+    "form": "LaTeX source of the accepted version, literatur/sparc_paper/",
+    "sha256_of_eprint": "792903260765acbb0d2ed5df47bc8f99f97e24da0911527393db7243888bc7fc"
+  },
+  "note": "Every check is logged whether or not it found anything (brief \u00a77). Entries with status OPEN must be resolved, or explicitly carried as limitations, before the affected claim enters the draft.",
+  "entries": [
+    {
+      "id": "D3",
+      "title": "catalogue counts against Lelli et al. 2016",
+      "expected": {
+        "n_galaxies": 175,
+        "n_curve_points": 3391
+      },
+      "found": {
+        "n_galaxies": "agrees",
+        "n_curve_points": "agrees"
+      },
+      "status": "resolved",
+      "search_protocol": "compared catalogue counts with the values read from the paper. Brief \u00a74 requires this before any fit and makes a mismatch a finding."
+    },
+    {
+      "id": "D4",
+      "title": "column units taken from the header, not assumed",
+      "expected": "every column read as a physical quantity carries a declared unit, and every unitless column is a recorded identifier, flag, count or text",
+      "found": {
+        "columns_used_by_this_analysis": [
+          "table1.Dist",
+          "table1.L3.6",
+          "table1.MHI",
+          "table1.Name",
+          "table1.Qual",
+          "table1.SBeff",
+          "table1.e_Dist",
+          "table1.e_i",
+          "table1.i",
+          "table2.Name",
+          "table2.Rad",
+          "table2.SBbulge",
+          "table2.SBdisk",
+          "table2.Vbulge",
+          "table2.Vdisk",
+          "table2.Vgas",
+          "table2.Vobs",
+          "table2.e_Vobs"
+        ],
+        "columns_without_a_declared_unit": [
+          "table1.EDD",
+          "table1.L16a",
+          "table1.L16b",
+          "table1.NEDname",
+          "table1.Name",
+          "table1.Nvel",
+          "table1.Qual",
+          "table1.RC",
+          "table1.Ref",
+          "table1.S4G",
+          "table1.SimbadName",
+          "table1.Type",
+          "table1.f_Dist",
+          "table1.recno",
+          "table2.Name",
+          "table2.recno"
+        ],
+        "used_columns_without_a_unit": [],
+        "unitless_columns_not_declared_dimensionless": [],
+        "dimensionless_declaration": "CDS ReadMe J/AJ/152/157, byte-by-byte descriptions of table1.dat and table2.dat",
+        "units": {
+          "table1.recno": "",
+          "table1.Name": "",
+          "table1.Nvel": "",
+          "table1.Type": "",
+          "table1.Dist": "Mpc",
+          "table1.e_Dist": "Mpc",
+          "table1.f_Dist": "",
+          "table1.i": "deg",
+          "table1.e_i": "deg",
+          "table1.L3.6": "GLsun",
+          "table1.e_L3.6": "GLsun",
+          "table1.Reff": "kpc",
+          "table1.SBeff": "Lsun/pc2",
+          "table1.Rdisk": "kpc",
+          "table1.SBdisk": "Lsun/pc2",
+          "table1.MHI": "GMsun",
+          "table1.RHI": "kpc",
+          "table1.Vflat": "km/s",
+          "table1.e_Vflat": "km/s",
+          "table1.Qual": "",
+          "table1.Ref": "",
+          "table1.L16a": "",
+          "table1.L16b": "",
+          "table1.S4G": "",
+          "table1.EDD": "",
+          "table1.RC": "",
+          "table1.SimbadName": "",
+          "table1.NEDname": "",
+          "table1._RA": "deg",
+          "table1._DE": "deg",
+          "table2.recno": "",
+          "table2.Name": "",
+          "table2.Dist": "Mpc",
+          "table2.Rad": "kpc",
+          "table2.Vobs": "km/s",
+          "table2.e_Vobs": "km/s",
+          "table2.Vgas": "km/s",
+          "table2.Vdisk": "km/s",
+          "table2.Vbulge": "km/s",
+          "table2.SBdisk": "Lsun/pc2",
+          "table2.SBbulge": "Lsun/pc2"
+        }
+      },
+      "status": "resolved",
+      "search_protocol": "read every unit out of the VizieR header into data/metadata.json, then checked the columns this pipeline actually binds to a role against that list, and checked every remaining unitless column against the dimensionless declaration in data/premises.json."
+    },
+    {
+      "id": "D5",
+      "title": "fiducial M/L applied once",
+      "expected": "V_disk(Ydisk=Y_fid) == tabulated Vdisk, and V^2 scales linearly in Y",
+      "found": {
+        "max_abs_residual_identity_1": 0.0,
+        "max_abs_residual_identity_2": 0.0,
+        "Ydisk_fid": 1.0,
+        "Ybul_fid": 1.0,
+        "fiducial_source": "Lelli, McGaugh & Schombert 2016, AJ 152, 157, Sect. 3.3 and Table 2 caption (arXiv:1606.09251, retrieved 2026-08-20); confirmed by CDS ReadMe J/AJ/152/157 table2.dat Note (3), sha256 cbc3830f34c03791..."
+      },
+      "status": "resolved",
+      "search_protocol": "evaluated models.v_baryons_sq at Y = Y_fid and at Y = 2 Y_fid on a real curve with gas and bulge zeroed, and compared with the tabulated column. A double application would fail identity 1 by the factor Y_fid."
+    },
+    {
+      "id": "D6",
+      "title": "inclination correction applied once",
+      "expected": "rescale_curve(i = i_catalogue) is the identity on Vobs; a trial inclination rescales it by sin(i_cat)/sin(i_trial) and by nothing else",
+      "found": {
+        "max_abs_change_at_catalogue_inclination": 0.0,
+        "max_abs_deviation_from_expected_rescaling": 0.0,
+        "catalogue_inclination_deg": 65.0
+      },
+      "status": "resolved",
+      "search_protocol": "called fitting.rescale_curve at the catalogue inclination and at i_cat + 5 deg and compared against the expected factor."
+    },
+    {
+      "id": "D7",
+      "title": "distance scaling applied to radius and baryonic velocity, not to Vobs",
+      "expected": "R -> R*f, Vbaryonic -> V*sqrt(f), Vobs unchanged",
+      "found": {
+        "max_abs_error_R": 4.440892098500626e-16,
+        "max_abs_error_Vdisk": 3.552713678800501e-15,
+        "max_abs_change_Vobs": 0.0,
+        "factor_tested": 1.44
+      },
+      "status": "resolved",
+      "search_protocol": "called fitting.rescale_curve with D scaled by 1.44 and compared each column against its expected scaling. Scaling Vobs with D, or scaling radius without velocity, fails here."
+    },
+    {
+      "id": "D8",
+      "title": "sign convention in the baryonic quadrature",
+      "expected": "V_bar^2 = Vgas|Vgas| + (Yd/Yd_fid) Vdisk|Vdisk| + (Yb/Yb_fid) Vbul|Vbul|, so that a tabulated inward contribution stays inward",
+      "found": {
+        "points_with_negative_Vgas": 361,
+        "galaxies_with_negative_Vgas": 48,
+        "n_galaxies": 175,
+        "points_with_negative_Vdisk": 0,
+        "points_with_negative_Vbul": 0,
+        "points_total": 3391,
+        "max_abs_difference_signed_vs_blind_square": 533.3377999999999,
+        "verdict": "negative components are present, so the convention matters; it must be confirmed against Lelli et al. 2016 before the fits are trusted",
+        "paper_premise": {
+          "location": "Sect. 3.3 'Mass Models', Eq. 3 and the sentence following it",
+          "quote": "V_bar = sqrt(|V_gas|V_gas + Upsilon_disk|V_disk|V_disk + Upsilon_bul|V_bul|V_bul) ... Note that absolute values are needed because V_gas can sometimes be negative in the innermost regions: this occurs when the gas distribution has a significant central depression and the material in the outer regions exerts a stronger gravitational force than that in the inner parts.",
+          "source": "Lelli, McGaugh & Schombert 2016, AJ 152, 157"
+        }
+      },
+      "status": "resolved",
+      "search_protocol": "counted negative entries in every baryonic column and measured the largest difference the two conventions would make. Where the count is non-zero this check does not settle the question and the paper must; the paper's own statement is then read from data/premises.json (DISCREPANCIES.md D14)."
+    },
+    {
+      "id": "D9",
+      "title": "beam information for the beam-limited observation count",
+      "expected": "a beam or resolution column in table1, giving one thinning scale per galaxy",
+      "found": {
+        "beam_column_found": null,
+        "n_galaxies": 175,
+        "n_galaxies_using_fallback": 175,
+        "fallback_scale_kpc": 2.0,
+        "N1_total": 3391,
+        "N2_total": 1202
+      },
+      "status": "OPEN -- investigate before any claim",
+      "search_protocol": "resolved a beam column from the VizieR header by description. Where absent, METHOD \u00a75's declared fallback of one point per 2 kpc was substituted; this is a logged deviation from the pre-registration, not a silent default."
+    },
+    {
+      "id": "D10",
+      "title": "synthetic-recovery bias against scatter (METHOD \u00a79)",
+      "expected": "|bias| <= scatter for every fitted parameter of every model",
+      "found": {
+        "parameters_failing": "none"
+      },
+      "status": "resolved",
+      "search_protocol": "read results/validation.json. Where a parameter fails, METHOD \u00a79 requires its measured bias be attached in every table reporting it and forbids any \u00a77.5 conclusion resting on it alone."
+    }
+  ],
+  "n_open": 1
+}

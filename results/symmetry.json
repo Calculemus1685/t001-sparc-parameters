@@ -1,0 +1,2494 @@
+{
+  "note": "The same two statistics applied to both frameworks. 'scatter' asks whether a fitted quantity is consistent with being one number across the sample; 'cost' asks what it costs in fit quality to hold it at an externally supplied value. Reporting only one of the two for a given framework was referee finding 2.",
+  "scatter": {
+    "mond_a0": {
+      "status": "ok",
+      "parameter": "a0",
+      "n": 175,
+      "n_at_bound": 15,
+      "fraction_at_bound": 0.08571428571428572,
+      "median": 8.021900177168957e-11,
+      "median_excluding_bound": 8.904142650249182e-11,
+      "scatter_dex": 0.46245406779482956,
+      "scatter_dex_excluding_bound": 0.3907480387461085,
+      "median_uncertainty_dex": 0.10305011396244279,
+      "median_uncertainty_dex_excluding_bound": 0.09717540230634622,
+      "scatter_exceeds_uncertainty": true,
+      "ratio_scatter_to_uncertainty_excluding_bound": 4.0210591309338986
+    },
+    "nfw_c": {
+      "status": "ok",
+      "parameter": "c",
+      "n": 175,
+      "n_at_bound": 43,
+      "fraction_at_bound": 0.24571428571428572,
+      "median": 5.7961375558862684,
+      "median_excluding_bound": 8.034908020583837,
+      "scatter_dex": 0.5305295948120129,
+      "scatter_dex_excluding_bound": 0.39972428778123004,
+      "median_uncertainty_dex": 0.41895816007369624,
+      "median_uncertainty_dex_excluding_bound": 0.25548278231749605,
+      "scatter_exceeds_uncertainty": true,
+      "ratio_scatter_to_uncertainty_excluding_bound": 1.5645840559403363
+    },
+    "nfw_V200": {
+      "status": "ok",
+      "parameter": "V200",
+      "n": 175,
+      "n_at_bound": 18,
+      "fraction_at_bound": 0.10285714285714286,
+      "median": 120.69680829193926,
+      "median_excluding_bound": 115.40059511605416,
+      "scatter_dex": 0.38353735788214827,
+      "scatter_dex_excluding_bound": 0.2996513600955022,
+      "median_uncertainty_dex": 0.19406470640335405,
+      "median_uncertainty_dex_excluding_bound": 0.1551677233115557,
+      "scatter_exceeds_uncertainty": true,
+      "ratio_scatter_to_uncertainty_excluding_bound": 1.931144916612864
+    },
+    "burkert_sigma0": {
+      "status": "ok",
+      "parameter": "rho0*r_core",
+      "n": 175,
+      "n_at_bound": 15,
+      "fraction_at_bound": 0.08571428571428572,
+      "median": 162.43512300346086,
+      "median_excluding_bound": 151.39480457397246,
+      "scatter_dex": 0.4580889706994749,
+      "scatter_dex_excluding_bound": 0.3951774896635351,
+      "median_uncertainty_dex": 0.2840435823195509,
+      "median_uncertainty_dex_excluding_bound": 0.23727475080176902,
+      "scatter_exceeds_uncertainty": true,
+      "ratio_scatter_to_uncertainty_excluding_bound": 1.665484794855757
+    }
+  },
+  "cost": {
+    "mond_a0_at_literature_value": {
+      "status": "ok",
+      "what": "holding a0 at the literature value instead of fitting it per galaxy",
+      "n": 175,
+      "median_delta_chi2_per_dof": 1.209370145250712,
+      "p84_delta_chi2_per_dof": 8.427457335562796,
+      "fraction_costing_less_than_1_per_dof": 0.4742857142857143,
+      "per_galaxy": [
+        {
+          "galaxy": "CamB",
+          "delta_chi2": 424.05739375786504,
+          "delta_chi2_per_dof": 53.00717421973313
+        },
+        {
+          "galaxy": "D512-2",
+          "delta_chi2": 0.24507074325175943,
+          "delta_chi2_per_dof": 0.08169024775058648
+        },
+        {
+          "galaxy": "D564-8",
+          "delta_chi2": 32.015828845945265,
+          "delta_chi2_per_dof": 6.403165769189053
+        },
+        {
+          "galaxy": "D631-7",
+          "delta_chi2": 110.92245715863825,
+          "delta_chi2_per_dof": 7.39483047724255
+        },
+        {
+          "galaxy": "DDO064",
+          "delta_chi2": 0.4940671302987787,
+          "delta_chi2_per_dof": 0.03800516386913682
+        },
+        {
+          "galaxy": "DDO154",
+          "delta_chi2": 345.30703668475087,
+          "delta_chi2_per_dof": 31.391548789522805
+        },
+        {
+          "galaxy": "DDO161",
+          "delta_chi2": 3395.8431944190907,
+          "delta_chi2_per_dof": 113.19477314730302
+        },
+        {
+          "galaxy": "DDO168",
+          "delta_chi2": 60.47373474952197,
+          "delta_chi2_per_dof": 6.7193038610579965
+        },
+        {
+          "galaxy": "DDO170",
+          "delta_chi2": 745.0848666957743,
+          "delta_chi2_per_dof": 106.44069524225347
+        },
+        {
+          "galaxy": "ESO079-G014",
+          "delta_chi2": 0.15219939910578262,
+          "delta_chi2_per_dof": 0.010871385650413044
+        },
+        {
+          "galaxy": "ESO116-G012",
+          "delta_chi2": 38.93351055378678,
+          "delta_chi2_per_dof": 2.780965039556199
+        },
+        {
+          "galaxy": "ESO444-G084",
+          "delta_chi2": 50.195212172192676,
+          "delta_chi2_per_dof": 8.365868695365446
+        },
+        {
+          "galaxy": "ESO563-G021",
+          "delta_chi2": 6.7918018077756415,
+          "delta_chi2_per_dof": 0.2342000623370911
+        },
+        {
+          "galaxy": "F561-1",
+          "delta_chi2": 74.4141296369463,
+          "delta_chi2_per_dof": 14.88282592738926
+        },
+        {
+          "galaxy": "F563-1",
+          "delta_chi2": 1.8304644527233904e-05,
+          "delta_chi2_per_dof": 1.144040282952119e-06
+        },
+        {
+          "galaxy": "F563-V1",
+          "delta_chi2": 118.16760255911888,
+          "delta_chi2_per_dof": 23.633520511823775
+        },
+        {
+          "galaxy": "F563-V2",
+          "delta_chi2": 0.6542925356483926,
+          "delta_chi2_per_dof": 0.07269917062759917
+        },
+        {
+          "galaxy": "F565-V2",
+          "delta_chi2": 0.5896441662527547,
+          "delta_chi2_per_dof": 0.09827402770879246
+        },
+        {
+          "galaxy": "F567-2",
+          "delta_chi2": 13.141469616597831,
+          "delta_chi2_per_dof": 3.285367404149458
+        },
+        {
+          "galaxy": "F568-1",
+          "delta_chi2": 0.009771820912455098,
+          "delta_chi2_per_dof": 0.0008883473556777362
+        },
+        {
+          "galaxy": "F568-3",
+          "delta_chi2": 0.0023954303775539643,
+          "delta_chi2_per_dof": 0.00014090766926788025
+        },
+        {
+          "galaxy": "F568-V1",
+          "delta_chi2": 2.291839709361624,
+          "delta_chi2_per_dof": 0.16370283638297314
+        },
+        {
+          "galaxy": "F571-8",
+          "delta_chi2": 249.82644656764154,
+          "delta_chi2_per_dof": 20.81887054730346
+        },
+        {
+          "galaxy": "F571-V1",
+          "delta_chi2": 0.5660254019043693,
+          "delta_chi2_per_dof": 0.09433756698406155
+        },
+        {
+          "galaxy": "F574-1",
+          "delta_chi2": 9.220586148295126,
+          "delta_chi2_per_dof": 0.7092758575611635
+        },
+        {
+          "galaxy": "F574-2",
+          "delta_chi2": 54.47233668255987,
+          "delta_chi2_per_dof": 13.618084170639968
+        },
+        {
+          "galaxy": "F579-V1",
+          "delta_chi2": 16.89129222417046,
+          "delta_chi2_per_dof": 1.2993301710900353
+        },
+        {
+          "galaxy": "F583-1",
+          "delta_chi2": 11.233092809416618,
+          "delta_chi2_per_dof": 0.4680455337256924
+        },
+        {
+          "galaxy": "F583-4",
+          "delta_chi2": 0.04081103929402552,
+          "delta_chi2_per_dof": 0.0037100944812750473
+        },
+        {
+          "galaxy": "IC2574",
+          "delta_chi2": 785.6626418908559,
+          "delta_chi2_per_dof": 23.80795884517745
+        },
+        {
+          "galaxy": "IC4202",
+          "delta_chi2": 9.910591237047697,
+          "delta_chi2_per_dof": 0.33035304123492326
+        },
+        {
+          "galaxy": "KK98-251",
+          "delta_chi2": 299.43295433652924,
+          "delta_chi2_per_dof": 21.388068166894946
+        },
+        {
+          "galaxy": "NGC0024",
+          "delta_chi2": 0.3609670844628283,
+          "delta_chi2_per_dof": 0.012891681587958155
+        },
+        {
+          "galaxy": "NGC0055",
+          "delta_chi2": 198.52180392031636,
+          "delta_chi2_per_dof": 9.926090196015817
+        },
+        {
+          "galaxy": "NGC0100",
+          "delta_chi2": 20.68065947124661,
+          "delta_chi2_per_dof": 1.0340329735623306
+        },
+        {
+          "galaxy": "NGC0247",
+          "delta_chi2": 63.03147603631149,
+          "delta_chi2_per_dof": 2.5212590414524594
+        },
+        {
+          "galaxy": "NGC0289",
+          "delta_chi2": 162.1520603855999,
+          "delta_chi2_per_dof": 6.00563186613333
+        },
+        {
+          "galaxy": "NGC0300",
+          "delta_chi2": 14.847493691527262,
+          "delta_chi2_per_dof": 0.6186455704803026
+        },
+        {
+          "galaxy": "NGC0801",
+          "delta_chi2": 367.0655996378948,
+          "delta_chi2_per_dof": 30.588799969824567
+        },
+        {
+          "galaxy": "NGC0891",
+          "delta_chi2": 72.81817281787046,
+          "delta_chi2_per_dof": 4.551135801116904
+        },
+        {
+          "galaxy": "NGC1003",
+          "delta_chi2": 4.335153902854614,
+          "delta_chi2_per_dof": 0.1238615400815604
+        },
+        {
+          "galaxy": "NGC1090",
+          "delta_chi2": 115.09921182234845,
+          "delta_chi2_per_dof": 5.004313557493411
+        },
+        {
+          "galaxy": "NGC1705",
+          "delta_chi2": 3.1407951521578585,
+          "delta_chi2_per_dof": 0.24159962708906604
+        },
+        {
+          "galaxy": "NGC2366",
+          "delta_chi2": 197.1378324661281,
+          "delta_chi2_per_dof": 7.885513298645123
+        },
+        {
+          "galaxy": "NGC2403",
+          "delta_chi2": 352.85963800455386,
+          "delta_chi2_per_dof": 4.900828305618804
+        },
+        {
+          "galaxy": "NGC2683",
+          "delta_chi2": 12.363758367594853,
+          "delta_chi2_per_dof": 1.3737509297327615
+        },
+        {
+          "galaxy": "NGC2841",
+          "delta_chi2": 39.90931319738671,
+          "delta_chi2_per_dof": 0.8314440249455565
+        },
+        {
+          "galaxy": "NGC2903",
+          "delta_chi2": 229.191327046607,
+          "delta_chi2_per_dof": 6.94519172868506
+        },
+        {
+          "galaxy": "NGC2915",
+          "delta_chi2": 42.66436704160136,
+          "delta_chi2_per_dof": 1.4711850704000469
+        },
+        {
+          "galaxy": "NGC2955",
+          "delta_chi2": 0.8038557765040082,
+          "delta_chi2_per_dof": 0.03653889893200037
+        },
+        {
+          "galaxy": "NGC2976",
+          "delta_chi2": 12.333943716007486,
+          "delta_chi2_per_dof": 0.4743824506156725
+        },
+        {
+          "galaxy": "NGC2998",
+          "delta_chi2": 56.38078121053255,
+          "delta_chi2_per_dof": 4.698398434211046
+        },
+        {
+          "galaxy": "NGC3109",
+          "delta_chi2": 68.2047668462439,
+          "delta_chi2_per_dof": 2.8418652852601625
+        },
+        {
+          "galaxy": "NGC3198",
+          "delta_chi2": 302.9698451596889,
+          "delta_chi2_per_dof": 7.2135677418973545
+        },
+        {
+          "galaxy": "NGC3521",
+          "delta_chi2": 2.826025143004518,
+          "delta_chi2_per_dof": 0.07065062857511295
+        },
+        {
+          "galaxy": "NGC3726",
+          "delta_chi2": 7.6384567502669825,
+          "delta_chi2_per_dof": 0.6944051591151802
+        },
+        {
+          "galaxy": "NGC3741",
+          "delta_chi2": 19.366667366353106,
+          "delta_chi2_per_dof": 0.9683333683176553
+        },
+        {
+          "galaxy": "NGC3769",
+          "delta_chi2": 0.09880520103503088,
+          "delta_chi2_per_dof": 0.008982291003184624
+        },
+        {
+          "galaxy": "NGC3877",
+          "delta_chi2": 0.9956384606747832,
+          "delta_chi2_per_dof": 0.0829698717228986
+        },
+        {
+          "galaxy": "NGC3893",
+          "delta_chi2": 3.8640231625970785,
+          "delta_chi2_per_dof": 0.42933590695523094
+        },
+        {
+          "galaxy": "NGC3917",
+          "delta_chi2": 7.77104041557088,
+          "delta_chi2_per_dof": 0.48569002597318
+        },
+        {
+          "galaxy": "NGC3949",
+          "delta_chi2": 0.2859973699021916,
+          "delta_chi2_per_dof": 0.04766622831703193
+        },
+        {
+          "galaxy": "NGC3953",
+          "delta_chi2": 14.971923744118062,
+          "delta_chi2_per_dof": 2.138846249159723
+        },
+        {
+          "galaxy": "NGC3972",
+          "delta_chi2": 1.8166779924592777,
+          "delta_chi2_per_dof": 0.2018531102732531
+        },
+        {
+          "galaxy": "NGC3992",
+          "delta_chi2": 18.83907966052307,
+          "delta_chi2_per_dof": 2.3548849575653836
+        },
+        {
+          "galaxy": "NGC4010",
+          "delta_chi2": 7.201595092926141,
+          "delta_chi2_per_dof": 0.6546904629932855
+        },
+        {
+          "galaxy": "NGC4013",
+          "delta_chi2": 0.3932801368606178,
+          "delta_chi2_per_dof": 0.0115670628488417
+        },
+        {
+          "galaxy": "NGC4051",
+          "delta_chi2": 4.6518994008596914,
+          "delta_chi2_per_dof": 0.7753165668099485
+        },
+        {
+          "galaxy": "NGC4068",
+          "delta_chi2": 24.008720915607704,
+          "delta_chi2_per_dof": 4.80174418312154
+        },
+        {
+          "galaxy": "NGC4085",
+          "delta_chi2": 8.203856306772249,
+          "delta_chi2_per_dof": 1.3673093844620414
+        },
+        {
+          "galaxy": "NGC4088",
+          "delta_chi2": 4.800517067292352,
+          "delta_chi2_per_dof": 0.43641064248112293
+        },
+        {
+          "galaxy": "NGC4100",
+          "delta_chi2": 11.24699924502572,
+          "delta_chi2_per_dof": 0.4889999671750313
+        },
+        {
+          "galaxy": "NGC4138",
+          "delta_chi2": 1.9560100532370948,
+          "delta_chi2_per_dof": 0.39120201064741894
+        },
+        {
+          "galaxy": "NGC4157",
+          "delta_chi2": 1.11242583723533,
+          "delta_chi2_per_dof": 0.07416172248235534
+        },
+        {
+          "galaxy": "NGC4183",
+          "delta_chi2": 50.27463939965733,
+          "delta_chi2_per_dof": 2.285210881802606
+        },
+        {
+          "galaxy": "NGC4214",
+          "delta_chi2": 5.6279151347603005,
+          "delta_chi2_per_dof": 0.4329165488277154
+        },
+        {
+          "galaxy": "NGC4217",
+          "delta_chi2": 1.579872852337715,
+          "delta_chi2_per_dof": 0.09293369719633618
+        },
+        {
+          "galaxy": "NGC4389",
+          "delta_chi2": 0.010568850225936899,
+          "delta_chi2_per_dof": 0.00211377004518738
+        },
+        {
+          "galaxy": "NGC4559",
+          "delta_chi2": 34.202881569506914,
+          "delta_chi2_per_dof": 1.1033187603066748
+        },
+        {
+          "galaxy": "NGC5005",
+          "delta_chi2": 0.102083497250952,
+          "delta_chi2_per_dof": 0.0063802185781845
+        },
+        {
+          "galaxy": "NGC5033",
+          "delta_chi2": 30.723701363790212,
+          "delta_chi2_per_dof": 1.5361850681895106
+        },
+        {
+          "galaxy": "NGC5055",
+          "delta_chi2": 882.4508977813337,
+          "delta_chi2_per_dof": 32.68336658449384
+        },
+        {
+          "galaxy": "NGC5371",
+          "delta_chi2": 761.2002909971925,
+          "delta_chi2_per_dof": 42.28890505539958
+        },
+        {
+          "galaxy": "NGC5585",
+          "delta_chi2": 29.767863981512875,
+          "delta_chi2_per_dof": 1.294254955717951
+        },
+        {
+          "galaxy": "NGC5907",
+          "delta_chi2": 357.94778260832584,
+          "delta_chi2_per_dof": 19.88598792268477
+        },
+        {
+          "galaxy": "NGC5985",
+          "delta_chi2": 11.893272844380135,
+          "delta_chi2_per_dof": 0.38365396272193986
+        },
+        {
+          "galaxy": "NGC6015",
+          "delta_chi2": 157.73557256271897,
+          "delta_chi2_per_dof": 3.6682691293655574
+        },
+        {
+          "galaxy": "NGC6195",
+          "delta_chi2": 0.007105278740361598,
+          "delta_chi2_per_dof": 0.00033834660668388564
+        },
+        {
+          "galaxy": "NGC6503",
+          "delta_chi2": 9.990688881257299,
+          "delta_chi2_per_dof": 0.3330229627085766
+        },
+        {
+          "galaxy": "NGC6674",
+          "delta_chi2": 37.16575094660432,
+          "delta_chi2_per_dof": 2.858903918969563
+        },
+        {
+          "galaxy": "NGC6789",
+          "delta_chi2": 1.6852629128247347,
+          "delta_chi2_per_dof": 0.5617543042749116
+        },
+        {
+          "galaxy": "NGC6946",
+          "delta_chi2": 24.95744764182207,
+          "delta_chi2_per_dof": 0.4456687078896798
+        },
+        {
+          "galaxy": "NGC7331",
+          "delta_chi2": 10.827465792900568,
+          "delta_chi2_per_dof": 0.3184548762617814
+        },
+        {
+          "galaxy": "NGC7793",
+          "delta_chi2": 3.218908585326375,
+          "delta_chi2_per_dof": 0.07153130189614167
+        },
+        {
+          "galaxy": "NGC7814",
+          "delta_chi2": 19.87092795371418,
+          "delta_chi2_per_dof": 1.2419329971071362
+        },
+        {
+          "galaxy": "PGC51017",
+          "delta_chi2": 450.9488678979468,
+          "delta_chi2_per_dof": 90.18977357958936
+        },
+        {
+          "galaxy": "UGC00128",
+          "delta_chi2": 1945.7874014482861,
+          "delta_chi2_per_dof": 92.65654292610887
+        },
+        {
+          "galaxy": "UGC00191",
+          "delta_chi2": 173.2102597473224,
+          "delta_chi2_per_dof": 21.6512824684153
+        },
+        {
+          "galaxy": "UGC00634",
+          "delta_chi2": 0.3366066026057566,
+          "delta_chi2_per_dof": 0.11220220086858552
+        },
+        {
+          "galaxy": "UGC00731",
+          "delta_chi2": 127.45293502013246,
+          "delta_chi2_per_dof": 11.586630456375678
+        },
+        {
+          "galaxy": "UGC00891",
+          "delta_chi2": 6.39511010030099,
+          "delta_chi2_per_dof": 1.5987775250752474
+        },
+        {
+          "galaxy": "UGC01230",
+          "delta_chi2": 33.24997399889761,
+          "delta_chi2_per_dof": 3.324997399889761
+        },
+        {
+          "galaxy": "UGC01281",
+          "delta_chi2": 0.7673721283614903,
+          "delta_chi2_per_dof": 0.03197383868172876
+        },
+        {
+          "galaxy": "UGC02023",
+          "delta_chi2": 0.036393278970308085,
+          "delta_chi2_per_dof": 0.009098319742577021
+        },
+        {
+          "galaxy": "UGC02259",
+          "delta_chi2": 25.982741700721746,
+          "delta_chi2_per_dof": 3.7118202429602496
+        },
+        {
+          "galaxy": "UGC02455",
+          "delta_chi2": 158.30438517785188,
+          "delta_chi2_per_dof": 22.614912168264556
+        },
+        {
+          "galaxy": "UGC02487",
+          "delta_chi2": 54.49727877275333,
+          "delta_chi2_per_dof": 3.6331519181835557
+        },
+        {
+          "galaxy": "UGC02885",
+          "delta_chi2": 0.46046597819638,
+          "delta_chi2_per_dof": 0.027086234011551767
+        },
+        {
+          "galaxy": "UGC02916",
+          "delta_chi2": 58.59969140492905,
+          "delta_chi2_per_dof": 1.4292607659738792
+        },
+        {
+          "galaxy": "UGC02953",
+          "delta_chi2": 219.28963212275437,
+          "delta_chi2_per_dof": 1.9406162134757023
+        },
+        {
+          "galaxy": "UGC03205",
+          "delta_chi2": 19.991625699777188,
+          "delta_chi2_per_dof": 0.43460055869080844
+        },
+        {
+          "galaxy": "UGC03546",
+          "delta_chi2": 3.7790356845579076,
+          "delta_chi2_per_dof": 0.1349655601627824
+        },
+        {
+          "galaxy": "UGC03580",
+          "delta_chi2": 39.46669706185678,
+          "delta_chi2_per_dof": 0.8770377124857062
+        },
+        {
+          "galaxy": "UGC04278",
+          "delta_chi2": 1.0717138431137911,
+          "delta_chi2_per_dof": 0.04465474346307463
+        },
+        {
+          "galaxy": "UGC04305",
+          "delta_chi2": 768.5716500020661,
+          "delta_chi2_per_dof": 36.59865000009839
+        },
+        {
+          "galaxy": "UGC04325",
+          "delta_chi2": 26.093827982892922,
+          "delta_chi2_per_dof": 3.727689711841846
+        },
+        {
+          "galaxy": "UGC04483",
+          "delta_chi2": 44.224515910919834,
+          "delta_chi2_per_dof": 6.317787987274262
+        },
+        {
+          "galaxy": "UGC04499",
+          "delta_chi2": 16.26246913819771,
+          "delta_chi2_per_dof": 2.0328086422747136
+        },
+        {
+          "galaxy": "UGC05005",
+          "delta_chi2": 4.022241971484172,
+          "delta_chi2_per_dof": 0.40222419714841723
+        },
+        {
+          "galaxy": "UGC05253",
+          "delta_chi2": 7.244578154063845,
+          "delta_chi2_per_dof": 0.10203631202906824
+        },
+        {
+          "galaxy": "UGC05414",
+          "delta_chi2": 0.01238245492077733,
+          "delta_chi2_per_dof": 0.002476490984155466
+        },
+        {
+          "galaxy": "UGC05716",
+          "delta_chi2": 325.1041789154273,
+          "delta_chi2_per_dof": 29.55492535594794
+        },
+        {
+          "galaxy": "UGC05721",
+          "delta_chi2": 26.606143195515664,
+          "delta_chi2_per_dof": 1.209370145250712
+        },
+        {
+          "galaxy": "UGC05750",
+          "delta_chi2": 5.767816467906781,
+          "delta_chi2_per_dof": 0.5767816467906781
+        },
+        {
+          "galaxy": "UGC05764",
+          "delta_chi2": 32.381898017503715,
+          "delta_chi2_per_dof": 3.597988668611524
+        },
+        {
+          "galaxy": "UGC05829",
+          "delta_chi2": 26.322984439890085,
+          "delta_chi2_per_dof": 2.6322984439890087
+        },
+        {
+          "galaxy": "UGC05918",
+          "delta_chi2": 7.143858660202809,
+          "delta_chi2_per_dof": 1.0205512371718297
+        },
+        {
+          "galaxy": "UGC05986",
+          "delta_chi2": 47.87217102901004,
+          "delta_chi2_per_dof": 3.4194407877864315
+        },
+        {
+          "galaxy": "UGC05999",
+          "delta_chi2": 3.8615069797873645,
+          "delta_chi2_per_dof": 0.9653767449468411
+        },
+        {
+          "galaxy": "UGC06399",
+          "delta_chi2": 0.001193493784037436,
+          "delta_chi2_per_dof": 0.0001491867230046795
+        },
+        {
+          "galaxy": "UGC06446",
+          "delta_chi2": 10.752454418322134,
+          "delta_chi2_per_dof": 0.6720284011451334
+        },
+        {
+          "galaxy": "UGC06614",
+          "delta_chi2": 0.7822385673686014,
+          "delta_chi2_per_dof": 0.07111259703350922
+        },
+        {
+          "galaxy": "UGC06628",
+          "delta_chi2": 37.81095293360315,
+          "delta_chi2_per_dof": 6.301825488933858
+        },
+        {
+          "galaxy": "UGC06667",
+          "delta_chi2": 3.782782835162614,
+          "delta_chi2_per_dof": 0.4728478543953267
+        },
+        {
+          "galaxy": "UGC06786",
+          "delta_chi2": 613.7966030223635,
+          "delta_chi2_per_dof": 14.274339605171242
+        },
+        {
+          "galaxy": "UGC06787",
+          "delta_chi2": 303.3355407917786,
+          "delta_chi2_per_dof": 4.396167257851864
+        },
+        {
+          "galaxy": "UGC06818",
+          "delta_chi2": 6.338670827720698,
+          "delta_chi2_per_dof": 0.9055244039600997
+        },
+        {
+          "galaxy": "UGC06917",
+          "delta_chi2": 0.00941182478999103,
+          "delta_chi2_per_dof": 0.000941182478999103
+        },
+        {
+          "galaxy": "UGC06923",
+          "delta_chi2": 0.558648134097429,
+          "delta_chi2_per_dof": 0.1117296268194858
+        },
+        {
+          "galaxy": "UGC06930",
+          "delta_chi2": 14.032166427535682,
+          "delta_chi2_per_dof": 1.55912960305952
+        },
+        {
+          "galaxy": "UGC06973",
+          "delta_chi2": 113.6324927251693,
+          "delta_chi2_per_dof": 16.233213246452756
+        },
+        {
+          "galaxy": "UGC06983",
+          "delta_chi2": 5.2003903563094305,
+          "delta_chi2_per_dof": 0.3250243972693394
+        },
+        {
+          "galaxy": "UGC07089",
+          "delta_chi2": 0.019166565635324373,
+          "delta_chi2_per_dof": 0.0017424150577567612
+        },
+        {
+          "galaxy": "UGC07125",
+          "delta_chi2": 936.3740558423676,
+          "delta_chi2_per_dof": 78.0311713201973
+        },
+        {
+          "galaxy": "UGC07151",
+          "delta_chi2": 19.253013896440663,
+          "delta_chi2_per_dof": 1.9253013896440663
+        },
+        {
+          "galaxy": "UGC07232",
+          "delta_chi2": 4.5299647040077184,
+          "delta_chi2_per_dof": 1.5099882346692395
+        },
+        {
+          "galaxy": "UGC07261",
+          "delta_chi2": 1.896100386355534,
+          "delta_chi2_per_dof": 0.31601673105925565
+        },
+        {
+          "galaxy": "UGC07323",
+          "delta_chi2": 0.4927911551952482,
+          "delta_chi2_per_dof": 0.05475457279947202
+        },
+        {
+          "galaxy": "UGC07399",
+          "delta_chi2": 29.477102085679476,
+          "delta_chi2_per_dof": 3.2752335650754976
+        },
+        {
+          "galaxy": "UGC07524",
+          "delta_chi2": 72.32648214322003,
+          "delta_chi2_per_dof": 2.4108827381073343
+        },
+        {
+          "galaxy": "UGC07559",
+          "delta_chi2": 21.214012009491658,
+          "delta_chi2_per_dof": 3.5356686682486096
+        },
+        {
+          "galaxy": "UGC07577",
+          "delta_chi2": 70.00638157279111,
+          "delta_chi2_per_dof": 8.75079769659889
+        },
+        {
+          "galaxy": "UGC07603",
+          "delta_chi2": 25.790149740745345,
+          "delta_chi2_per_dof": 2.344559067340486
+        },
+        {
+          "galaxy": "UGC07608",
+          "delta_chi2": 1.0817219709154653,
+          "delta_chi2_per_dof": 0.15453171013078076
+        },
+        {
+          "galaxy": "UGC07690",
+          "delta_chi2": 9.29683745113253,
+          "delta_chi2_per_dof": 1.5494729085220884
+        },
+        {
+          "galaxy": "UGC07866",
+          "delta_chi2": 6.429062976525868,
+          "delta_chi2_per_dof": 1.0715104960876447
+        },
+        {
+          "galaxy": "UGC08286",
+          "delta_chi2": 8.913119824294697,
+          "delta_chi2_per_dof": 0.5570699890184185
+        },
+        {
+          "galaxy": "UGC08490",
+          "delta_chi2": 0.07843156175101118,
+          "delta_chi2_per_dof": 0.0027045366121038338
+        },
+        {
+          "galaxy": "UGC08550",
+          "delta_chi2": 3.9700227254014244,
+          "delta_chi2_per_dof": 0.3970022725401424
+        },
+        {
+          "galaxy": "UGC08699",
+          "delta_chi2": 0.0009887131013393002,
+          "delta_chi2_per_dof": 2.535161798305898e-05
+        },
+        {
+          "galaxy": "UGC08837",
+          "delta_chi2": 53.310768982183745,
+          "delta_chi2_per_dof": 7.615824140311964
+        },
+        {
+          "galaxy": "UGC09037",
+          "delta_chi2": 0.07571686113654152,
+          "delta_chi2_per_dof": 0.0036055648160257868
+        },
+        {
+          "galaxy": "UGC09133",
+          "delta_chi2": 1451.6403906131222,
+          "delta_chi2_per_dof": 21.994551372926093
+        },
+        {
+          "galaxy": "UGC09992",
+          "delta_chi2": 14.68744289743203,
+          "delta_chi2_per_dof": 3.6718607243580075
+        },
+        {
+          "galaxy": "UGC10310",
+          "delta_chi2": 14.157086746607689,
+          "delta_chi2_per_dof": 2.3595144577679483
+        },
+        {
+          "galaxy": "UGC11455",
+          "delta_chi2": 2.102494916972944,
+          "delta_chi2_per_dof": 0.060071283342084114
+        },
+        {
+          "galaxy": "UGC11557",
+          "delta_chi2": 5.614037100848732,
+          "delta_chi2_per_dof": 0.5103670091680665
+        },
+        {
+          "galaxy": "UGC11820",
+          "delta_chi2": 880.2302040325994,
+          "delta_chi2_per_dof": 97.80335600362216
+        },
+        {
+          "galaxy": "UGC11914",
+          "delta_chi2": 135.22974522287723,
+          "delta_chi2_per_dof": 2.146503892426623
+        },
+        {
+          "galaxy": "UGC12506",
+          "delta_chi2": 47.73862299070746,
+          "delta_chi2_per_dof": 1.591287433023582
+        },
+        {
+          "galaxy": "UGC12632",
+          "delta_chi2": 92.3092717076002,
+          "delta_chi2_per_dof": 6.593519407685728
+        },
+        {
+          "galaxy": "UGC12732",
+          "delta_chi2": 57.90041983836118,
+          "delta_chi2_per_dof": 3.8600279892240787
+        },
+        {
+          "galaxy": "UGCA281",
+          "delta_chi2": 0.029748422090273063,
+          "delta_chi2_per_dof": 0.004958070348378844
+        },
+        {
+          "galaxy": "UGCA442",
+          "delta_chi2": 4.384689124818806,
+          "delta_chi2_per_dof": 0.6263841606884009
+        },
+        {
+          "galaxy": "UGCA444",
+          "delta_chi2": 62.05630411287698,
+          "delta_chi2_per_dof": 1.7730372603679136
+        }
+      ]
+    },
+    "nfw_both_parameters_external": {
+      "status": "ok",
+      "what": "cost of determining BOTH NFW halo parameters externally (abundance matching for the mass, the concentration-mass relation for the concentration), leaving only the mass-to-light ratio free -- the same number of free parameters per galaxy as MOND with a0 held fixed",
+      "n": 175,
+      "median_delta_chi2_per_dof": 3.123091369007007,
+      "p84_delta_chi2_per_dof": 24.018213329876254,
+      "fraction_costing_less_than_1_per_dof": 0.26285714285714284,
+      "per_galaxy": [
+        {
+          "galaxy": "CamB",
+          "chi2_constrained": 1221.9355769115562,
+          "chi2_free": 28.800013970620682,
+          "delta_chi2": 1193.1355629409354,
+          "delta_chi2_per_dof": 149.14194536761693,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "D512-2",
+          "chi2_constrained": 31.562068765221092,
+          "chi2_free": 0.27604535792835483,
+          "delta_chi2": 31.28602340729274,
+          "delta_chi2_per_dof": 10.42867446909758,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "D564-8",
+          "chi2_constrained": 360.1349035546203,
+          "chi2_free": 2.882060921081642,
+          "delta_chi2": 357.25284263353865,
+          "delta_chi2_per_dof": 71.45056852670773,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "D631-7",
+          "chi2_constrained": 321.6092285487434,
+          "chi2_free": 60.02918991047054,
+          "delta_chi2": 261.5800386382728,
+          "delta_chi2_per_dof": 17.43866924255152,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "DDO064",
+          "chi2_constrained": 15.199855012701764,
+          "chi2_free": 6.58519450416158,
+          "delta_chi2": 8.614660508540185,
+          "delta_chi2_per_dof": 0.6626661929646296,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "DDO154",
+          "chi2_constrained": 512.0776319096935,
+          "chi2_free": 85.62046374476003,
+          "delta_chi2": 426.4571681649335,
+          "delta_chi2_per_dof": 38.76883346953941,
+          "Ydisk_constrained": 0.1303720237474571
+        },
+        {
+          "galaxy": "DDO161",
+          "chi2_constrained": 456.14558367160566,
+          "chi2_free": 18.629282534062682,
+          "delta_chi2": 437.516301137543,
+          "delta_chi2_per_dof": 14.583876704584766,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "DDO168",
+          "chi2_constrained": 189.94305164234916,
+          "chi2_free": 78.44015219399303,
+          "delta_chi2": 111.50289944835613,
+          "delta_chi2_per_dof": 12.389211049817348,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "DDO170",
+          "chi2_constrained": 128.84542431579342,
+          "chi2_free": 12.569078440909212,
+          "delta_chi2": 116.27634587488421,
+          "delta_chi2_per_dof": 16.610906553554887,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "ESO079-G014",
+          "chi2_constrained": 82.2795492614632,
+          "chi2_free": 45.6888860464026,
+          "delta_chi2": 36.5906632150606,
+          "delta_chi2_per_dof": 2.613618801075757,
+          "Ydisk_constrained": 0.5606588036512532
+        },
+        {
+          "galaxy": "ESO116-G012",
+          "chi2_constrained": 90.63185677432944,
+          "chi2_free": 29.999446626214425,
+          "delta_chi2": 60.632410148115014,
+          "delta_chi2_per_dof": 4.330886439151072,
+          "Ydisk_constrained": 0.8345939969235591
+        },
+        {
+          "galaxy": "ESO444-G084",
+          "chi2_constrained": 22.70206554169113,
+          "chi2_free": 3.087311597590967,
+          "delta_chi2": 19.614753944100162,
+          "delta_chi2_per_dof": 3.269125657350027,
+          "Ydisk_constrained": 2.411087019102791
+        },
+        {
+          "galaxy": "ESO563-G021",
+          "chi2_constrained": 814.9932622383776,
+          "chi2_free": 478.50767900005513,
+          "delta_chi2": 336.4855832383225,
+          "delta_chi2_per_dof": 11.602951146149051,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "F561-1",
+          "chi2_constrained": 118.89710147698426,
+          "chi2_free": 1.2012561523978469,
+          "delta_chi2": 117.69584532458641,
+          "delta_chi2_per_dof": 23.53916906491728,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "F563-1",
+          "chi2_constrained": 22.488045954756206,
+          "chi2_free": 16.018190105026463,
+          "delta_chi2": 6.469855849729743,
+          "delta_chi2_per_dof": 0.40436599060810896,
+          "Ydisk_constrained": 1.5157939610790514
+        },
+        {
+          "galaxy": "F563-V1",
+          "chi2_constrained": 255.91852104280701,
+          "chi2_free": 0.8136838689977399,
+          "delta_chi2": 255.10483717380927,
+          "delta_chi2_per_dof": 51.02096743476186,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "F563-V2",
+          "chi2_constrained": 7.9095450959105085,
+          "chi2_free": 2.685245398510682,
+          "delta_chi2": 5.224299697399827,
+          "delta_chi2_per_dof": 0.5804777441555363,
+          "Ydisk_constrained": 2.111643895930846
+        },
+        {
+          "galaxy": "F565-V2",
+          "chi2_constrained": 9.034391168453563,
+          "chi2_free": 1.8554123214975486,
+          "delta_chi2": 7.1789788469560145,
+          "delta_chi2_per_dof": 1.1964964744926692,
+          "Ydisk_constrained": 0.7309422286384207
+        },
+        {
+          "galaxy": "F567-2",
+          "chi2_constrained": 29.286075718536992,
+          "chi2_free": 1.0780509081865568,
+          "delta_chi2": 28.208024810350434,
+          "delta_chi2_per_dof": 7.0520062025876085,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "F568-1",
+          "chi2_constrained": 11.643639574043673,
+          "chi2_free": 8.05951795998502,
+          "delta_chi2": 3.5841216140586525,
+          "delta_chi2_per_dof": 0.3258292376416957,
+          "Ydisk_constrained": 1.7307421721222782
+        },
+        {
+          "galaxy": "F568-3",
+          "chi2_constrained": 152.20783842708124,
+          "chi2_free": 50.61208965310178,
+          "delta_chi2": 101.59574877397947,
+          "delta_chi2_per_dof": 5.976220516116439,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "F568-V1",
+          "chi2_constrained": 2.4545553702803713,
+          "chi2_free": 1.781289063619727,
+          "delta_chi2": 0.6732663066606444,
+          "delta_chi2_per_dof": 0.04809045047576031,
+          "Ydisk_constrained": 1.8493898842694145
+        },
+        {
+          "galaxy": "F571-8",
+          "chi2_constrained": 408.78846818679335,
+          "chi2_free": 33.19099383305337,
+          "delta_chi2": 375.59747435374,
+          "delta_chi2_per_dof": 31.299789529478332,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "F571-V1",
+          "chi2_constrained": 5.06782700587999,
+          "chi2_free": 1.5919638677041064,
+          "delta_chi2": 3.4758631381758835,
+          "delta_chi2_per_dof": 0.579310523029314,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "F574-1",
+          "chi2_constrained": 23.338703010920586,
+          "chi2_free": 18.082044576092137,
+          "delta_chi2": 5.256658434828449,
+          "delta_chi2_per_dof": 0.4043583411406499,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "F574-2",
+          "chi2_constrained": 91.1140624623733,
+          "chi2_free": 0.09774526764448735,
+          "delta_chi2": 91.01631719472881,
+          "delta_chi2_per_dof": 22.754079298682203,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "F579-V1",
+          "chi2_constrained": 16.76872619207108,
+          "chi2_free": 2.2524295135564842,
+          "delta_chi2": 14.516296678514598,
+          "delta_chi2_per_dof": 1.1166382060395845,
+          "Ydisk_constrained": 0.6840485888076083
+        },
+        {
+          "galaxy": "F583-1",
+          "chi2_constrained": 84.48639446560999,
+          "chi2_free": 35.202835766774506,
+          "delta_chi2": 49.283558698835485,
+          "delta_chi2_per_dof": 2.0534816124514785,
+          "Ydisk_constrained": 0.22159156321355636
+        },
+        {
+          "galaxy": "F583-4",
+          "chi2_constrained": 7.295755903634699,
+          "chi2_free": 1.1459260519359118,
+          "delta_chi2": 6.1498298516987875,
+          "delta_chi2_per_dof": 0.5590754410635261,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "IC2574",
+          "chi2_constrained": 19207.472412280677,
+          "chi2_free": 1117.5407624380553,
+          "delta_chi2": 18089.93164984262,
+          "delta_chi2_per_dof": 548.1797469649279,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "IC4202",
+          "chi2_constrained": 965.4137619602097,
+          "chi2_free": 544.1064602461909,
+          "delta_chi2": 421.3073017140189,
+          "delta_chi2_per_dof": 13.59055811980706,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "KK98-251",
+          "chi2_constrained": 612.1193487472575,
+          "chi2_free": 20.6411524359819,
+          "delta_chi2": 591.4781963112756,
+          "delta_chi2_per_dof": 42.248442593662546,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC0024",
+          "chi2_constrained": 16.929508862363583,
+          "chi2_free": 8.87429701523909,
+          "delta_chi2": 8.055211847124493,
+          "delta_chi2_per_dof": 0.2876861373973033,
+          "Ydisk_constrained": 1.2423726073052357
+        },
+        {
+          "galaxy": "NGC0055",
+          "chi2_constrained": 304.9524939511761,
+          "chi2_free": 35.50682479610029,
+          "delta_chi2": 269.44566915507585,
+          "delta_chi2_per_dof": 13.472283457753793,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC0100",
+          "chi2_constrained": 45.716618504295745,
+          "chi2_free": 14.364612223445107,
+          "delta_chi2": 31.352006280850638,
+          "delta_chi2_per_dof": 1.5676003140425319,
+          "Ydisk_constrained": 0.2530145080979119
+        },
+        {
+          "galaxy": "NGC0247",
+          "chi2_constrained": 148.92880629547165,
+          "chi2_free": 37.955242290512416,
+          "delta_chi2": 110.97356400495923,
+          "delta_chi2_per_dof": 4.438942560198369,
+          "Ydisk_constrained": 0.181620520476603
+        },
+        {
+          "galaxy": "NGC0289",
+          "chi2_constrained": 71.58720965531737,
+          "chi2_free": 47.90341475896596,
+          "delta_chi2": 23.683794896351408,
+          "delta_chi2_per_dof": 0.8771775887537558,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "NGC0300",
+          "chi2_constrained": 44.97254737186315,
+          "chi2_free": 14.854884572237479,
+          "delta_chi2": 30.11766279962567,
+          "delta_chi2_per_dof": 1.2549026166510695,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "NGC0801",
+          "chi2_constrained": 800.0922869732912,
+          "chi2_free": 54.069577075834225,
+          "delta_chi2": 746.0227098974569,
+          "delta_chi2_per_dof": 62.16855915812141,
+          "Ydisk_constrained": 0.15906429772199415
+        },
+        {
+          "galaxy": "NGC0891",
+          "chi2_constrained": 99.05549427836837,
+          "chi2_free": 29.462154090230932,
+          "delta_chi2": 69.59334018813743,
+          "delta_chi2_per_dof": 4.093725893419849,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "NGC1003",
+          "chi2_constrained": 333.65178151322164,
+          "chi2_free": 76.19061040356998,
+          "delta_chi2": 257.4611711096517,
+          "delta_chi2_per_dof": 7.356033460275762,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "NGC1090",
+          "chi2_constrained": 94.09827461647794,
+          "chi2_free": 52.770745172927825,
+          "delta_chi2": 41.32752944355011,
+          "delta_chi2_per_dof": 1.7968491062413092,
+          "Ydisk_constrained": 0.32986013458192154
+        },
+        {
+          "galaxy": "NGC1705",
+          "chi2_constrained": 3.4479729896448164,
+          "chi2_free": 0.7819168055635954,
+          "delta_chi2": 2.6660561840812207,
+          "delta_chi2_per_dof": 0.20508124492932467,
+          "Ydisk_constrained": 1.7307421721222782
+        },
+        {
+          "galaxy": "NGC2366",
+          "chi2_constrained": 269.3210317254957,
+          "chi2_free": 68.86229334902197,
+          "delta_chi2": 200.45873837647372,
+          "delta_chi2_per_dof": 8.018349535058949,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC2403",
+          "chi2_constrained": 2250.537947049465,
+          "chi2_free": 639.6633957399368,
+          "delta_chi2": 1610.8745513095282,
+          "delta_chi2_per_dof": 22.37325765707678,
+          "Ydisk_constrained": 0.7810505720627529
+        },
+        {
+          "galaxy": "NGC2683",
+          "chi2_constrained": 67.50623234043563,
+          "chi2_free": 6.5538396046204594,
+          "delta_chi2": 60.952392735815174,
+          "delta_chi2_per_dof": 6.095239273581518,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "NGC2841",
+          "chi2_constrained": 2422.223096894284,
+          "chi2_free": 63.547436277340836,
+          "delta_chi2": 2358.6756606169433,
+          "delta_chi2_per_dof": 48.13623797177436,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "NGC2903",
+          "chi2_constrained": 489.6047852571156,
+          "chi2_free": 184.57514696282004,
+          "delta_chi2": 305.0296382942956,
+          "delta_chi2_per_dof": 9.243322372554411,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "NGC2915",
+          "chi2_constrained": 51.99857589141259,
+          "chi2_free": 18.718540906623584,
+          "delta_chi2": 33.28003498478901,
+          "delta_chi2_per_dof": 1.1475874132685866,
+          "Ydisk_constrained": 1.2423726073052357
+        },
+        {
+          "galaxy": "NGC2955",
+          "chi2_constrained": 687.7571950497824,
+          "chi2_free": 60.521407118305,
+          "delta_chi2": 627.2357879314774,
+          "delta_chi2_per_dof": 27.27112121441206,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "NGC2976",
+          "chi2_constrained": 83.54696820078988,
+          "chi2_free": 20.37854309906796,
+          "delta_chi2": 63.168425101721915,
+          "delta_chi2_per_dof": 2.4295548116046892,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "NGC2998",
+          "chi2_constrained": 113.55113278517899,
+          "chi2_free": 14.744269183057593,
+          "delta_chi2": 98.8068636021214,
+          "delta_chi2_per_dof": 8.233905300176783,
+          "Ydisk_constrained": 0.288893405415139
+        },
+        {
+          "galaxy": "NGC3109",
+          "chi2_constrained": 926.5817008383485,
+          "chi2_free": 194.17185393715178,
+          "delta_chi2": 732.4098469011967,
+          "delta_chi2_per_dof": 30.51707695421653,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC3198",
+          "chi2_constrained": 81.77572066122858,
+          "chi2_free": 55.47070676336598,
+          "delta_chi2": 26.305013897862594,
+          "delta_chi2_per_dof": 0.6263098547110142,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "NGC3521",
+          "chi2_constrained": 13.264205915875683,
+          "chi2_free": 9.01459304892089,
+          "delta_chi2": 4.249612866954793,
+          "delta_chi2_per_dof": 0.10624032167386983,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "NGC3726",
+          "chi2_constrained": 29.40971039947391,
+          "chi2_free": 19.143046984249413,
+          "delta_chi2": 10.266663415224496,
+          "delta_chi2_per_dof": 0.9333330377476815,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "NGC3741",
+          "chi2_constrained": 93.75431392189275,
+          "chi2_free": 6.504058984366716,
+          "delta_chi2": 87.25025493752602,
+          "delta_chi2_per_dof": 4.362512746876301,
+          "Ydisk_constrained": 0.19407116713016972
+        },
+        {
+          "galaxy": "NGC3769",
+          "chi2_constrained": 6.774507580156282,
+          "chi2_free": 4.261983883542605,
+          "delta_chi2": 2.512523696613677,
+          "delta_chi2_per_dof": 0.2284112451466979,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "NGC3877",
+          "chi2_constrained": 66.45724266603739,
+          "chi2_free": 39.38055748156081,
+          "delta_chi2": 27.07668518447658,
+          "delta_chi2_per_dof": 2.2563904320397152,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "NGC3893",
+          "chi2_constrained": 11.694277422565323,
+          "chi2_free": 3.72238115316734,
+          "delta_chi2": 7.971896269397982,
+          "delta_chi2_per_dof": 0.8857662521553313,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "NGC3917",
+          "chi2_constrained": 75.25174232011697,
+          "chi2_free": 39.43255673483136,
+          "delta_chi2": 35.81918558528562,
+          "delta_chi2_per_dof": 2.238699099080351,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "NGC3949",
+          "chi2_constrained": 2.822734096124724,
+          "chi2_free": 0.5789188109378541,
+          "delta_chi2": 2.24381528518687,
+          "delta_chi2_per_dof": 0.37396921419781165,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "NGC3953",
+          "chi2_constrained": 27.16137864472663,
+          "chi2_free": 1.3556205587069445,
+          "delta_chi2": 25.805758086019683,
+          "delta_chi2_per_dof": 3.686536869431383,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "NGC3972",
+          "chi2_constrained": 17.121785152900575,
+          "chi2_free": 8.323057634323229,
+          "delta_chi2": 8.798727518577346,
+          "delta_chi2_per_dof": 0.9776363909530384,
+          "Ydisk_constrained": 0.6401634130802835
+        },
+        {
+          "galaxy": "NGC3992",
+          "chi2_constrained": 153.97958997815365,
+          "chi2_free": 2.870285523267726,
+          "delta_chi2": 151.10930445488592,
+          "delta_chi2_per_dof": 18.88866305686074,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "NGC4010",
+          "chi2_constrained": 38.19141213666174,
+          "chi2_free": 20.840068604638574,
+          "delta_chi2": 17.351343532023165,
+          "delta_chi2_per_dof": 1.5773948665475606,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "NGC4013",
+          "chi2_constrained": 82.3445473755056,
+          "chi2_free": 23.113279607398027,
+          "delta_chi2": 59.23126776810757,
+          "delta_chi2_per_dof": 1.6923219362316448,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "NGC4051",
+          "chi2_constrained": 8.115117015291663,
+          "chi2_free": 3.2190257258055577,
+          "delta_chi2": 4.896091289486105,
+          "delta_chi2_per_dof": 0.8160152149143508,
+          "Ydisk_constrained": 0.288893405415139
+        },
+        {
+          "galaxy": "NGC4068",
+          "chi2_constrained": 100.27829540358604,
+          "chi2_free": 5.942075439767519,
+          "delta_chi2": 94.33621996381852,
+          "delta_chi2_per_dof": 18.867243992763704,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC4085",
+          "chi2_constrained": 30.732644270997735,
+          "chi2_free": 16.09401754623328,
+          "delta_chi2": 14.638626724764453,
+          "delta_chi2_per_dof": 2.4397711207940755,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "NGC4088",
+          "chi2_constrained": 8.830905599897715,
+          "chi2_free": 4.1003902696679475,
+          "delta_chi2": 4.730515330229768,
+          "delta_chi2_per_dof": 0.43004684820270617,
+          "Ydisk_constrained": 0.2530145080979119
+        },
+        {
+          "galaxy": "NGC4100",
+          "chi2_constrained": 67.49365404575238,
+          "chi2_free": 18.866999077728632,
+          "delta_chi2": 48.62665496802374,
+          "delta_chi2_per_dof": 2.114202389914076,
+          "Ydisk_constrained": 0.5606588036512532
+        },
+        {
+          "galaxy": "NGC4138",
+          "chi2_constrained": 10.448963623332046,
+          "chi2_free": 3.0633344658421975,
+          "delta_chi2": 7.3856291574898485,
+          "delta_chi2_per_dof": 1.2309381929149747,
+          "Ydisk_constrained": 0.5990936932725087
+        },
+        {
+          "galaxy": "NGC4157",
+          "chi2_constrained": 13.062934065784708,
+          "chi2_free": 3.18905030204207,
+          "delta_chi2": 9.873883763742638,
+          "delta_chi2_per_dof": 0.6171177352339149,
+          "Ydisk_constrained": 0.32986013458192154
+        },
+        {
+          "galaxy": "NGC4183",
+          "chi2_constrained": 11.438639655670038,
+          "chi2_free": 3.459936432772124,
+          "delta_chi2": 7.978703222897914,
+          "delta_chi2_per_dof": 0.3626683283135415,
+          "Ydisk_constrained": 0.40245575044070164
+        },
+        {
+          "galaxy": "NGC4214",
+          "chi2_constrained": 9.48198101859614,
+          "chi2_free": 6.612163703672302,
+          "delta_chi2": 2.8698173149238384,
+          "delta_chi2_per_dof": 0.22075517807106448,
+          "Ydisk_constrained": 1.0880770838640337
+        },
+        {
+          "galaxy": "NGC4217",
+          "chi2_constrained": 150.0909446571363,
+          "chi2_free": 27.66975040702033,
+          "delta_chi2": 122.42119425011597,
+          "delta_chi2_per_dof": 6.801177458339776,
+          "Ydisk_constrained": 0.3524730638368322
+        },
+        {
+          "galaxy": "NGC4389",
+          "chi2_constrained": 23.551869583110584,
+          "chi2_free": 13.28897202343498,
+          "delta_chi2": 10.262897559675604,
+          "delta_chi2_per_dof": 2.0525795119351207,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "NGC4559",
+          "chi2_constrained": 7.156812224984365,
+          "chi2_free": 5.631428521003597,
+          "delta_chi2": 1.5253837039807676,
+          "delta_chi2_per_dof": 0.04920592593486347,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "NGC5005",
+          "chi2_constrained": 1.6964848170717721,
+          "chi2_free": 0.7942522755726803,
+          "delta_chi2": 0.9022325414990918,
+          "delta_chi2_per_dof": 0.05307250244112305,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "NGC5033",
+          "chi2_constrained": 519.1820286678152,
+          "chi2_free": 48.97214704898177,
+          "delta_chi2": 470.20988161883344,
+          "delta_chi2_per_dof": 22.39094674375397,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "NGC5055",
+          "chi2_constrained": 6606.7645980016905,
+          "chi2_free": 63.94997226320847,
+          "delta_chi2": 6542.814625738482,
+          "delta_chi2_per_dof": 242.3264676199438,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "NGC5371",
+          "chi2_constrained": 1550.3070454049578,
+          "chi2_free": 67.99980245959476,
+          "delta_chi2": 1482.307242945363,
+          "delta_chi2_per_dof": 82.3504023858535,
+          "Ydisk_constrained": 0.16996864576007512
+        },
+        {
+          "galaxy": "NGC5585",
+          "chi2_constrained": 294.5098688230219,
+          "chi2_free": 122.53888577811188,
+          "delta_chi2": 171.97098304491004,
+          "delta_chi2_per_dof": 7.476999262822176,
+          "Ydisk_constrained": 0.2530145080979119
+        },
+        {
+          "galaxy": "NGC5907",
+          "chi2_constrained": 867.267596337503,
+          "chi2_free": 64.0816921755028,
+          "delta_chi2": 803.1859041620003,
+          "delta_chi2_per_dof": 44.62143912011113,
+          "Ydisk_constrained": 0.288893405415139
+        },
+        {
+          "galaxy": "NGC5985",
+          "chi2_constrained": 1431.2721626669456,
+          "chi2_free": 50.693419609318084,
+          "delta_chi2": 1380.5787430576274,
+          "delta_chi2_per_dof": 43.14308572055086,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "NGC6015",
+          "chi2_constrained": 451.3967285939829,
+          "chi2_free": 347.6933407788747,
+          "delta_chi2": 103.70338781510821,
+          "delta_chi2_per_dof": 2.41170669337461,
+          "Ydisk_constrained": 0.6840485888076083
+        },
+        {
+          "galaxy": "NGC6195",
+          "chi2_constrained": 1576.5282938012936,
+          "chi2_free": 33.80702429505349,
+          "delta_chi2": 1542.72126950624,
+          "delta_chi2_per_dof": 70.12369406846545,
+          "Ydisk_constrained": 0.23678234808601195
+        },
+        {
+          "galaxy": "NGC6503",
+          "chi2_constrained": 87.89271612601827,
+          "chi2_free": 40.25863617362763,
+          "delta_chi2": 47.63407995239064,
+          "delta_chi2_per_dof": 1.5878026650796881,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "NGC6674",
+          "chi2_constrained": 646.2092848830696,
+          "chi2_free": 18.093773352654978,
+          "delta_chi2": 628.1155115304146,
+          "delta_chi2_per_dof": 44.8653936807439,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "NGC6789",
+          "chi2_constrained": 5.269170413595434,
+          "chi2_free": 4.006916482817075,
+          "delta_chi2": 1.2622539307783596,
+          "delta_chi2_per_dof": 0.42075131025945317,
+          "Ydisk_constrained": 2.411087019102791
+        },
+        {
+          "galaxy": "NGC6946",
+          "chi2_constrained": 135.40202583265412,
+          "chi2_free": 86.60128291178312,
+          "delta_chi2": 48.800742920871,
+          "delta_chi2_per_dof": 0.8561533845766842,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "NGC7331",
+          "chi2_constrained": 433.73719729329855,
+          "chi2_free": 22.03333853068455,
+          "delta_chi2": 411.703858762614,
+          "delta_chi2_per_dof": 11.762967393217544,
+          "Ydisk_constrained": 0.2530145080979119
+        },
+        {
+          "galaxy": "NGC7793",
+          "chi2_constrained": 41.71145110674482,
+          "chi2_free": 38.63275240705184,
+          "delta_chi2": 3.0786986996929784,
+          "delta_chi2_per_dof": 0.06841552665984396,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "NGC7814",
+          "chi2_constrained": 34.998532040204644,
+          "chi2_free": 5.74338366830468,
+          "delta_chi2": 29.255148371899963,
+          "delta_chi2_per_dof": 1.7208910806999977,
+          "Ydisk_constrained": 0.7309422286384207
+        },
+        {
+          "galaxy": "PGC51017",
+          "chi2_constrained": 752.6260064329512,
+          "chi2_free": 5.286606529547252,
+          "delta_chi2": 747.3393999034039,
+          "delta_chi2_per_dof": 149.46787998068078,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC00128",
+          "chi2_constrained": 163.75375956870536,
+          "chi2_free": 60.623119045854914,
+          "delta_chi2": 103.13064052285046,
+          "delta_chi2_per_dof": 4.910982882040498,
+          "Ydisk_constrained": 0.7309422286384207
+        },
+        {
+          "galaxy": "UGC00191",
+          "chi2_constrained": 28.535275311050725,
+          "chi2_free": 19.12185281694491,
+          "delta_chi2": 9.413422494105816,
+          "delta_chi2_per_dof": 1.176677811763227,
+          "Ydisk_constrained": 0.288893405415139
+        },
+        {
+          "galaxy": "UGC00634",
+          "chi2_constrained": 29.615799396086302,
+          "chi2_free": 5.073895172275158,
+          "delta_chi2": 24.541904223811144,
+          "delta_chi2_per_dof": 8.180634741270381,
+          "Ydisk_constrained": 0.9529441759006738
+        },
+        {
+          "galaxy": "UGC00731",
+          "chi2_constrained": 6.678045169813795,
+          "chi2_free": 1.4125564167370988,
+          "delta_chi2": 5.2654887530766965,
+          "delta_chi2_per_dof": 0.47868079573424516,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "UGC00891",
+          "chi2_constrained": 113.32042802921646,
+          "chi2_free": 7.187645145572815,
+          "delta_chi2": 106.13278288364364,
+          "delta_chi2_per_dof": 26.53319572091091,
+          "Ydisk_constrained": 0.14885951874621803
+        },
+        {
+          "galaxy": "UGC01230",
+          "chi2_constrained": 10.342013422773364,
+          "chi2_free": 7.251395028104618,
+          "delta_chi2": 3.0906183946687467,
+          "delta_chi2_per_dof": 0.30906183946687465,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "UGC01281",
+          "chi2_constrained": 84.95056581669796,
+          "chi2_free": 21.42294652247674,
+          "delta_chi2": 63.527619294221225,
+          "delta_chi2_per_dof": 2.6469841372592176,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC02023",
+          "chi2_constrained": 9.924649260264289,
+          "chi2_free": 1.6689485162516204,
+          "delta_chi2": 8.255700744012668,
+          "delta_chi2_per_dof": 2.063925186003167,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC02259",
+          "chi2_constrained": 28.010146221162543,
+          "chi2_free": 4.086939440637966,
+          "delta_chi2": 23.923206780524577,
+          "delta_chi2_per_dof": 3.417600968646368,
+          "Ydisk_constrained": 0.9529441759006738
+        },
+        {
+          "galaxy": "UGC02455",
+          "chi2_constrained": 220.8523986182953,
+          "chi2_free": 16.929071896619966,
+          "delta_chi2": 203.92332672167532,
+          "delta_chi2_per_dof": 29.131903817382188,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC02487",
+          "chi2_constrained": 2116.576890260066,
+          "chi2_free": 52.54402658410125,
+          "delta_chi2": 2064.032863675965,
+          "delta_chi2_per_dof": 129.0020539797478,
+          "Ydisk_constrained": 0.2073753439998441
+        },
+        {
+          "galaxy": "UGC02885",
+          "chi2_constrained": 409.69718392750127,
+          "chi2_free": 12.517075346367863,
+          "delta_chi2": 397.1801085811334,
+          "delta_chi2_per_dof": 22.065561587840747,
+          "Ydisk_constrained": 0.2073753439998441
+        },
+        {
+          "galaxy": "UGC02916",
+          "chi2_constrained": 568.5187058066899,
+          "chi2_free": 171.86256041827232,
+          "delta_chi2": 396.6561453884176,
+          "delta_chi2_per_dof": 9.444193937819467,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "UGC02953",
+          "chi2_constrained": 29532.217306758772,
+          "chi2_free": 615.3536751708455,
+          "delta_chi2": 28916.863631587927,
+          "delta_chi2_per_dof": 253.6566985227011,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "UGC03205",
+          "chi2_constrained": 1090.518561667874,
+          "chi2_free": 120.01820859640554,
+          "delta_chi2": 970.5003530714686,
+          "delta_chi2_per_dof": 20.648943682371673,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "UGC03546",
+          "chi2_constrained": 126.63578759564814,
+          "chi2_free": 22.3565091578755,
+          "delta_chi2": 104.27927843777263,
+          "delta_chi2_per_dof": 3.5958371875094013,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "UGC03580",
+          "chi2_constrained": 640.3672792490515,
+          "chi2_free": 88.57742974054996,
+          "delta_chi2": 551.7898495085016,
+          "delta_chi2_per_dof": 11.995431511054381,
+          "Ydisk_constrained": 0.32986013458192154
+        },
+        {
+          "galaxy": "UGC04278",
+          "chi2_constrained": 96.23879433293288,
+          "chi2_free": 21.28460147676472,
+          "delta_chi2": 74.95419285616816,
+          "delta_chi2_per_dof": 3.123091369007007,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "UGC04305",
+          "chi2_constrained": 864.5538006364658,
+          "chi2_free": 36.12722087412551,
+          "delta_chi2": 828.4265797623402,
+          "delta_chi2_per_dof": 39.44888475058763,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC04325",
+          "chi2_constrained": 26.897768154539975,
+          "chi2_free": 9.804213136852598,
+          "delta_chi2": 17.09355501768738,
+          "delta_chi2_per_dof": 2.441936431098197,
+          "Ydisk_constrained": 1.2423726073052357
+        },
+        {
+          "galaxy": "UGC04483",
+          "chi2_constrained": 68.60686100501297,
+          "chi2_free": 3.5312950745345457,
+          "delta_chi2": 65.07556593047843,
+          "delta_chi2_per_dof": 9.296509418639776,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC04499",
+          "chi2_constrained": 8.591876746871238,
+          "chi2_free": 5.637851969504859,
+          "delta_chi2": 2.954024777366379,
+          "delta_chi2_per_dof": 0.36925309717079735,
+          "Ydisk_constrained": 0.1393094279401684
+        },
+        {
+          "galaxy": "UGC05005",
+          "chi2_constrained": 22.758858902561833,
+          "chi2_free": 1.7257796849860951,
+          "delta_chi2": 21.03307921757574,
+          "delta_chi2_per_dof": 2.103307921757574,
+          "Ydisk_constrained": 0.1393094279401684
+        },
+        {
+          "galaxy": "UGC05253",
+          "chi2_constrained": 5310.072906117598,
+          "chi2_free": 155.6494593386998,
+          "delta_chi2": 5154.423446778898,
+          "delta_chi2_per_dof": 71.58921453859581,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "UGC05414",
+          "chi2_constrained": 29.029618054514344,
+          "chi2_free": 2.3706091265294225,
+          "delta_chi2": 26.65900892798492,
+          "delta_chi2_per_dof": 5.331801785596984,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC05716",
+          "chi2_constrained": 40.70520550989901,
+          "chi2_free": 16.097733702598337,
+          "delta_chi2": 24.607471807300673,
+          "delta_chi2_per_dof": 2.2370428915727882,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "UGC05721",
+          "chi2_constrained": 51.11550292485725,
+          "chi2_free": 17.588334916980013,
+          "delta_chi2": 33.527168007877236,
+          "delta_chi2_per_dof": 1.523962182176238,
+          "Ydisk_constrained": 1.6197063106278835
+        },
+        {
+          "galaxy": "UGC05750",
+          "chi2_constrained": 70.1656242412949,
+          "chi2_free": 5.6109500386861875,
+          "delta_chi2": 64.55467420260872,
+          "delta_chi2_per_dof": 6.455467420260872,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC05764",
+          "chi2_constrained": 90.5792683326525,
+          "chi2_free": 52.69727387710101,
+          "delta_chi2": 37.88199445555149,
+          "delta_chi2_per_dof": 4.209110495061277,
+          "Ydisk_constrained": 1.976171262900502
+        },
+        {
+          "galaxy": "UGC05829",
+          "chi2_constrained": 20.084361376052247,
+          "chi2_free": 0.6596859199441037,
+          "delta_chi2": 19.424675456108144,
+          "delta_chi2_per_dof": 1.9424675456108145,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC05918",
+          "chi2_constrained": 20.7779201476195,
+          "chi2_free": 0.524450617527019,
+          "delta_chi2": 20.25346953009248,
+          "delta_chi2_per_dof": 2.8933527900132114,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC05986",
+          "chi2_constrained": 121.19145739983743,
+          "chi2_free": 64.14853519556108,
+          "delta_chi2": 57.04292220427635,
+          "delta_chi2_per_dof": 4.074494443162597,
+          "Ydisk_constrained": 1.0182714372893016
+        },
+        {
+          "galaxy": "UGC05999",
+          "chi2_constrained": 21.033164693631058,
+          "chi2_free": 6.473840013045933,
+          "delta_chi2": 14.559324680585124,
+          "delta_chi2_per_dof": 3.639831170146281,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "UGC06399",
+          "chi2_constrained": 8.980461124238932,
+          "chi2_free": 3.3288918474840457,
+          "delta_chi2": 5.651569276754886,
+          "delta_chi2_per_dof": 0.7064461595943607,
+          "Ydisk_constrained": 0.45952626648874445
+        },
+        {
+          "galaxy": "UGC06446",
+          "chi2_constrained": 4.7867325117083315,
+          "chi2_free": 2.9954372183696334,
+          "delta_chi2": 1.791295293338698,
+          "delta_chi2_per_dof": 0.11195595583366863,
+          "Ydisk_constrained": 0.8345939969235591
+        },
+        {
+          "galaxy": "UGC06614",
+          "chi2_constrained": 7.43111922394438,
+          "chi2_free": 1.271315183726324,
+          "delta_chi2": 6.159804040218056,
+          "delta_chi2_per_dof": 0.5133170033515047,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "UGC06628",
+          "chi2_constrained": 62.93555348374879,
+          "chi2_free": 0.9191717334908196,
+          "delta_chi2": 62.01638175025797,
+          "delta_chi2_per_dof": 10.336063625042994,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC06667",
+          "chi2_constrained": 15.932554201633437,
+          "chi2_free": 7.583119832300919,
+          "delta_chi2": 8.349434369332517,
+          "delta_chi2_per_dof": 1.0436792961665646,
+          "Ydisk_constrained": 0.9529441759006738
+        },
+        {
+          "galaxy": "UGC06786",
+          "chi2_constrained": 122.56300589008049,
+          "chi2_free": 24.520698090347576,
+          "delta_chi2": 98.04230779973291,
+          "delta_chi2_per_dof": 2.228234268175748,
+          "Ydisk_constrained": 0.7810505720627529
+        },
+        {
+          "galaxy": "UGC06787",
+          "chi2_constrained": 2345.2209552432114,
+          "chi2_free": 1230.9791911994678,
+          "delta_chi2": 1114.2417640437436,
+          "delta_chi2_per_dof": 15.917739486339194,
+          "Ydisk_constrained": 0.6840485888076083
+        },
+        {
+          "galaxy": "UGC06818",
+          "chi2_constrained": 39.40217442010278,
+          "chi2_free": 11.324193751885026,
+          "delta_chi2": 28.077980668217755,
+          "delta_chi2_per_dof": 4.011140095459679,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC06917",
+          "chi2_constrained": 10.340813757134287,
+          "chi2_free": 5.591089306164233,
+          "delta_chi2": 4.749724450970054,
+          "delta_chi2_per_dof": 0.47497244509700537,
+          "Ydisk_constrained": 0.5246897065375582
+        },
+        {
+          "galaxy": "UGC06923",
+          "chi2_constrained": 3.9968518291111743,
+          "chi2_free": 2.6293471384306146,
+          "delta_chi2": 1.3675046906805597,
+          "delta_chi2_per_dof": 0.2735009381361119,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "UGC06930",
+          "chi2_constrained": 2.5754617095821404,
+          "chi2_free": 2.061612210548348,
+          "delta_chi2": 0.5138494990337925,
+          "delta_chi2_per_dof": 0.0570943887815325,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "UGC06973",
+          "chi2_constrained": 150.30981932672245,
+          "chi2_free": 2.088542830502343,
+          "delta_chi2": 148.2212764962201,
+          "delta_chi2_per_dof": 18.527659562027512,
+          "Ydisk_constrained": 0.30869793907648196
+        },
+        {
+          "galaxy": "UGC06983",
+          "chi2_constrained": 9.881318881772188,
+          "chi2_free": 8.648802846101855,
+          "delta_chi2": 1.2325160356703329,
+          "delta_chi2_per_dof": 0.0770322522293958,
+          "Ydisk_constrained": 0.7810505720627529
+        },
+        {
+          "galaxy": "UGC07089",
+          "chi2_constrained": 39.9762486218039,
+          "chi2_free": 1.8162053257654673,
+          "delta_chi2": 38.16004329603843,
+          "delta_chi2_per_dof": 3.469094845094403,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC07125",
+          "chi2_constrained": 415.1931882081008,
+          "chi2_free": 9.096404395990945,
+          "delta_chi2": 406.0967838121099,
+          "delta_chi2_per_dof": 33.84139865100916,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC07151",
+          "chi2_constrained": 32.83525371871208,
+          "chi2_free": 16.39749146607298,
+          "delta_chi2": 16.4377622526391,
+          "delta_chi2_per_dof": 1.64377622526391,
+          "Ydisk_constrained": 0.32986013458192154
+        },
+        {
+          "galaxy": "UGC07232",
+          "chi2_constrained": 6.414985764873877,
+          "chi2_free": 2.862601345681284,
+          "delta_chi2": 3.5523844191925926,
+          "delta_chi2_per_dof": 1.1841281397308643,
+          "Ydisk_constrained": 0.4910282088742755
+        },
+        {
+          "galaxy": "UGC07261",
+          "chi2_constrained": 2.1653092186787273,
+          "chi2_free": 0.09957577549454726,
+          "delta_chi2": 2.06573344318418,
+          "delta_chi2_per_dof": 0.3442889071973633,
+          "Ydisk_constrained": 0.37663617911266256
+        },
+        {
+          "galaxy": "UGC07323",
+          "chi2_constrained": 25.67780901338468,
+          "chi2_free": 3.302659687452353,
+          "delta_chi2": 22.375149325932327,
+          "delta_chi2_per_dof": 2.4861277028813697,
+          "Ydisk_constrained": 0.16996864576007512
+        },
+        {
+          "galaxy": "UGC07399",
+          "chi2_constrained": 39.29893715390517,
+          "chi2_free": 7.030608314651203,
+          "delta_chi2": 32.26832883925397,
+          "delta_chi2_per_dof": 3.5853698710282185,
+          "Ydisk_constrained": 2.5763744681590643
+        },
+        {
+          "galaxy": "UGC07524",
+          "chi2_constrained": 73.59934208308015,
+          "chi2_free": 20.987583323489957,
+          "delta_chi2": 52.61175875959019,
+          "delta_chi2_per_dof": 1.7537252919863395,
+          "Ydisk_constrained": 0.1303720237474571
+        },
+        {
+          "galaxy": "UGC07559",
+          "chi2_constrained": 77.81145830815835,
+          "chi2_free": 1.6263875067877227,
+          "delta_chi2": 76.18507080137063,
+          "delta_chi2_per_dof": 12.697511800228439,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC07577",
+          "chi2_constrained": 250.43347205936794,
+          "chi2_free": 0.7603257161076442,
+          "delta_chi2": 249.6731463432603,
+          "delta_chi2_per_dof": 31.209143292907537,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC07603",
+          "chi2_constrained": 18.88193143438035,
+          "chi2_free": 14.235656148895657,
+          "delta_chi2": 4.646275285484691,
+          "delta_chi2_per_dof": 0.4223886623167901,
+          "Ydisk_constrained": 0.6401634130802835
+        },
+        {
+          "galaxy": "UGC07608",
+          "chi2_constrained": 8.094819455861941,
+          "chi2_free": 2.4967081496433727,
+          "delta_chi2": 5.598111306218568,
+          "delta_chi2_per_dof": 0.7997301866026526,
+          "Ydisk_constrained": 0.5606588036512532
+        },
+        {
+          "galaxy": "UGC07690",
+          "chi2_constrained": 18.559636702948673,
+          "chi2_free": 1.6517888152059093,
+          "delta_chi2": 16.907847887742765,
+          "delta_chi2_per_dof": 2.8179746479571275,
+          "Ydisk_constrained": 0.3524730638368322
+        },
+        {
+          "galaxy": "UGC07866",
+          "chi2_constrained": 33.26808625558415,
+          "chi2_free": 0.16439091982162893,
+          "delta_chi2": 33.103695335762524,
+          "delta_chi2_per_dof": 5.517282555960421,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC08286",
+          "chi2_constrained": 40.983971289822236,
+          "chi2_free": 23.21677656047543,
+          "delta_chi2": 17.767194729346805,
+          "delta_chi2_per_dof": 1.1104496705841753,
+          "Ydisk_constrained": 0.9529441759006738
+        },
+        {
+          "galaxy": "UGC08490",
+          "chi2_constrained": 34.64624153590529,
+          "chi2_free": 3.1440846100430386,
+          "delta_chi2": 31.502156925862252,
+          "delta_chi2_per_dof": 1.0862812733055949,
+          "Ydisk_constrained": 0.8918079886444001
+        },
+        {
+          "galaxy": "UGC08550",
+          "chi2_constrained": 13.39575029629523,
+          "chi2_free": 4.672191734291168,
+          "delta_chi2": 8.723558562004062,
+          "delta_chi2_per_dof": 0.8723558562004061,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "UGC08699",
+          "chi2_constrained": 37.66046779944402,
+          "chi2_free": 23.23174137558423,
+          "delta_chi2": 14.42872642385979,
+          "delta_chi2_per_dof": 0.36071816059649475,
+          "Ydisk_constrained": 0.6840485888076083
+        },
+        {
+          "galaxy": "UGC08837",
+          "chi2_constrained": 373.07264042490567,
+          "chi2_free": 21.638867238467522,
+          "delta_chi2": 351.43377318643815,
+          "delta_chi2_per_dof": 50.20482474091973,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC09037",
+          "chi2_constrained": 70.12522638451915,
+          "chi2_free": 23.746728618119366,
+          "delta_chi2": 46.37849776639979,
+          "delta_chi2_per_dof": 2.208499893638085,
+          "Ydisk_constrained": 0.19407116713016972
+        },
+        {
+          "galaxy": "UGC09133",
+          "chi2_constrained": 15529.975886971766,
+          "chi2_free": 444.25133587120587,
+          "delta_chi2": 15085.72455110056,
+          "delta_chi2_per_dof": 225.16006792687404,
+          "Ydisk_constrained": 0.2073753439998441
+        },
+        {
+          "galaxy": "UGC09992",
+          "chi2_constrained": 26.304982421256494,
+          "chi2_free": 0.031755380507644995,
+          "delta_chi2": 26.27322704074885,
+          "delta_chi2_per_dof": 6.5683067601872125,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC10310",
+          "chi2_constrained": 3.828389803783699,
+          "chi2_free": 0.5806289501164037,
+          "delta_chi2": 3.2477608536672955,
+          "delta_chi2_per_dof": 0.5412934756112159,
+          "Ydisk_constrained": 0.181620520476603
+        },
+        {
+          "galaxy": "UGC11455",
+          "chi2_constrained": 413.03179608049214,
+          "chi2_free": 167.4090648133861,
+          "delta_chi2": 245.62273126710605,
+          "delta_chi2_per_dof": 7.017792321917316,
+          "Ydisk_constrained": 0.22159156321355636
+        },
+        {
+          "galaxy": "UGC11557",
+          "chi2_constrained": 35.518926889239346,
+          "chi2_free": 10.791532038540195,
+          "delta_chi2": 24.72739485069915,
+          "delta_chi2_per_dof": 2.2479449864271954,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGC11820",
+          "chi2_constrained": 108.02678521507637,
+          "chi2_free": 2.7985617369990696,
+          "delta_chi2": 105.2282234780773,
+          "delta_chi2_per_dof": 11.692024830897477,
+          "Ydisk_constrained": 0.2530145080979119
+        },
+        {
+          "galaxy": "UGC11914",
+          "chi2_constrained": 672.6620433960958,
+          "chi2_free": 50.610620024184044,
+          "delta_chi2": 622.0514233719117,
+          "delta_chi2_per_dof": 9.71955349018612,
+          "Ydisk_constrained": 0.6840485888076083
+        },
+        {
+          "galaxy": "UGC12506",
+          "chi2_constrained": 112.2284097353513,
+          "chi2_free": 4.229778229379618,
+          "delta_chi2": 107.99863150597169,
+          "delta_chi2_per_dof": 3.5999543835323897,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "UGC12632",
+          "chi2_constrained": 6.378084282689602,
+          "chi2_free": 3.049299665462403,
+          "delta_chi2": 3.328784617227199,
+          "delta_chi2_per_dof": 0.23777032980194276,
+          "Ydisk_constrained": 0.14885951874621803
+        },
+        {
+          "galaxy": "UGC12732",
+          "chi2_constrained": 13.369430051903908,
+          "chi2_free": 1.5470218084865797,
+          "delta_chi2": 11.822408243417328,
+          "delta_chi2_per_dof": 0.7881605495611552,
+          "Ydisk_constrained": 0.43004533299053654
+        },
+        {
+          "galaxy": "UGCA281",
+          "chi2_constrained": 23.70841127810837,
+          "chi2_free": 1.8363118046321805,
+          "delta_chi2": 21.872099473476187,
+          "delta_chi2_per_dof": 3.645349912246031,
+          "Ydisk_constrained": 0.1
+        },
+        {
+          "galaxy": "UGCA442",
+          "chi2_constrained": 72.3516003093452,
+          "chi2_free": 12.012834753144373,
+          "delta_chi2": 60.338765556200826,
+          "delta_chi2_per_dof": 8.619823650885833,
+          "Ydisk_constrained": 0.2703594327258475
+        },
+        {
+          "galaxy": "UGCA444",
+          "chi2_constrained": 55.8191005112232,
+          "chi2_free": 1.9797517769932726,
+          "delta_chi2": 53.83934873422992,
+          "delta_chi2_per_dof": 1.5382671066922835,
+          "Ydisk_constrained": 0.1
+        }
+      ]
+    }
+  },
+  "excluding_bound_fits": {
+    "nfw_halo_stellar_mass": {
+      "status": "ok",
+      "n_all": 175,
+      "n_excluding_bound": 132,
+      "n_excluded": 43,
+      "median_deviation_dex_all": -0.34468045355793286,
+      "median_deviation_dex_excluding_bound": -0.13697287561715932,
+      "fraction_within_scatter_all": 0.09714285714285714,
+      "fraction_within_scatter_excluding_bound": 0.12121212121212122,
+      "excluded_on": [
+        "c"
+      ]
+    },
+    "burkert_surface_density": {
+      "status": "ok",
+      "n_all": 175,
+      "n_excluding_bound": 160,
+      "n_excluded": 15,
+      "median_deviation_dex_all": 0.06067994163749324,
+      "median_deviation_dex_excluding_bound": 0.030104401178703277,
+      "fraction_within_scatter_all": 0.38285714285714284,
+      "fraction_within_scatter_excluding_bound": 0.4,
+      "excluded_on": [
+        "r_core",
+        "rho0"
+      ]
+    },
+    "nfw_concentration_mass": {
+      "status": "ok",
+      "n_all": 175,
+      "n_excluding_bound": 132,
+      "n_excluded": 43,
+      "median_deviation_dex_all": -0.19036680032762532,
+      "median_deviation_dex_excluding_bound": -0.05947606894505397,
+      "fraction_within_scatter_all": 0.15428571428571428,
+      "fraction_within_scatter_excluding_bound": 0.20454545454545456,
+      "excluded_on": [
+        "c"
+      ]
+    }
+  },
+  "halo_mass_spread": {
+    "median_logM200": 11.74820340836305,
+    "median_logM200_at_c_bound": 12.675676976075158,
+    "n_above_1e13": 28,
+    "n_above_1e13_at_c_bound": 14,
+    "n_above_1e14": 0,
+    "max_logM200": 13.600026064091304
+  },
+  "ml_excluding_bound": {
+    "baryons": {
+      "all": {
+        "n": 175,
+        "median_Ydisk": 2.181849536893147,
+        "median_offset_dex": 0.6398547934515326,
+        "fraction_within": 0.02857142857142857
+      },
+      "excluding_bound": {
+        "n": 144,
+        "median_Ydisk": 1.7063330491841737,
+        "median_offset_dex": 0.5330882547328379,
+        "fraction_within": 0.034722222222222224
+      },
+      "n_at_bound": 31,
+      "fraction_at_bound": 0.17714285714285713
+    },
+    "nfw": {
+      "all": {
+        "n": 175,
+        "median_Ydisk": 0.3517703070804036,
+        "median_offset_dex": -0.1527108264498525,
+        "fraction_within": 0.16
+      },
+      "excluding_bound": {
+        "n": 114,
+        "median_Ydisk": 0.5941050286014224,
+        "median_offset_dex": 0.07488039724228598,
+        "fraction_within": 0.24561403508771928
+      },
+      "n_at_bound": 61,
+      "fraction_at_bound": 0.3485714285714286
+    },
+    "burkert": {
+      "all": {
+        "n": 175,
+        "median_Ydisk": 0.4056373177645792,
+        "median_offset_dex": -0.09083210201046599,
+        "fraction_within": 0.13142857142857142
+      },
+      "excluding_bound": {
+        "n": 113,
+        "median_Ydisk": 0.6893178764034689,
+        "median_offset_dex": 0.13944953706649973,
+        "fraction_within": 0.20353982300884957
+      },
+      "n_at_bound": 62,
+      "fraction_at_bound": 0.35428571428571426
+    },
+    "piso": {
+      "all": {
+        "n": 175,
+        "median_Ydisk": 0.46706199207841376,
+        "median_offset_dex": -0.029595477023021177,
+        "fraction_within": 0.17714285714285713
+      },
+      "excluding_bound": {
+        "n": 132,
+        "median_Ydisk": 0.6179469654503622,
+        "median_offset_dex": 0.09195850040826126,
+        "fraction_within": 0.23484848484848486
+      },
+      "n_at_bound": 43,
+      "fraction_at_bound": 0.24571428571428572
+    },
+    "mond": {
+      "all": {
+        "n": 175,
+        "median_Ydisk": 0.4030667570711965,
+        "median_offset_dex": -0.09359302314124135,
+        "fraction_within": 0.24
+      },
+      "excluding_bound": {
+        "n": 145,
+        "median_Ydisk": 0.4808792510028187,
+        "median_offset_dex": -0.016933965813647034,
+        "fraction_within": 0.2896551724137931
+      },
+      "n_at_bound": 30,
+      "fraction_at_bound": 0.17142857142857143
+    }
+  }
+}

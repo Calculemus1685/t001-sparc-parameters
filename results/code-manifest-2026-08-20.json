@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-08-20T21:26:45.480724+00:00",
+  "python_executable": "/home/USER/miniforge3/envs/agsci/bin/python",
+  "python_version": "3.12.13 | packaged by conda-forge | (main, Aug 11 2026, 10:27:28) [GCC 14.4.0]",
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.5",
+    "astropy": "8.0.1"
+  },
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)",
+  "code_sha256": {
+    "audit.py": "fd08b64e0eeed2cab1b9f5a15290b78b6a09da36e78811254f8a6d152188881c",
+    "check_env.py": "658a086b0c60c8f51306a73798a0625e30aab982a933c07b832c692ae9ebb18a",
+    "counting.py": "fd7c90d69f5ae1a39bb26033492b5434c35c7de4a837984b3692e729fe0fbf98",
+    "effective.py": "b0ca7e71a32e95d2e6f2e26ccad79144bd4afcb95ffd3c9004390e567a82c86e",
+    "external_constants.py": "f5222ee668189db3c2ad8dd35aa2d3eb339801e77ff4f91d74841723940e15c7",
+    "fetch_sparc.py": "74e2aaa3884e9ae683681df35fe3310be5030e4959d3003a9a6d92569e8038ca",
+    "figures.py": "132ca3fa0534a273dd4f943702c7cd63246537d2be79faf2a684e09016870e62",
+    "fitting.py": "be62be3afc690f37cba36f33175b4c22882d6101233910e067d432fb390ee534",
+    "make_draft.py": "6945baf502207111858f5fbcc6be753afcd2d438e1935e8ca06393e3e5ae2d9e",
+    "models.py": "23c486a22da2e1390cec5b1df825a2070e63a9a3f65d19c6461eec020ecd0054",
+    "run_all.py": "2fa2dea605666924ebf8643dae15342996613188946138f4c78e704274bcc4a3",
+    "selfcheck.py": "420354ddfc4a7918b1261894397884e2a45ce70a74d3980e2227bb2b74b92139",
+    "sparc_io.py": "c21ef7620769dea750d4328e37fc65ae28837e2664e98a5bbdc343f13f9b51e7",
+    "test_pipeline.py": "5f6fd03339b6225664a0892047255df13901df4a0637a5505b6e03e74cbc61e8",
+    "validate.py": "9ce266038aded176b7935c656c50720b1be4c628e5f5e39caa827eb5728090af"
+  }
+}

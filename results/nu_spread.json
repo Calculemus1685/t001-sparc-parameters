@@ -1,0 +1,177 @@
+{
+  "primary": "simple",
+  "note": "Every MOND number in the draft, under each declared interpolating function. The primary is the one named in the pre-registration; the other two are the declared variants.",
+  "functions": {
+    "simple": {
+      "bookkeeping": {
+        "all": {
+          "n": 175,
+          "median_Ydisk": 0.4030667570711965,
+          "median_offset_dex": -0.09359302314124135,
+          "fraction_within": 0.24
+        },
+        "excluding_bound": {
+          "n": 145,
+          "median_Ydisk": 0.4808792510028187,
+          "median_offset_dex": -0.016933965813647034,
+          "fraction_within": 0.2896551724137931
+        },
+        "n_at_bound": 30,
+        "fraction_at_bound": 0.17142857142857143
+      },
+      "n": 175,
+      "median_chi2_reduced": 3.1166283923961045,
+      "p16_chi2_reduced": 0.807162280339057,
+      "p84_chi2_reduced": 16.11816784645666,
+      "band_fractions": {
+        "acceptable": 0.37142857142857144,
+        "marginal": 0.2571428571428571,
+        "unacceptable": 0.37142857142857144
+      },
+      "median_Ydisk": 0.4030667570711965,
+      "fraction_Ydisk_at_bound": 0.17142857142857143,
+      "a0_scatter": {
+        "n": 175,
+        "n_at_bound": 15,
+        "fraction_at_bound": 0.08571428571428572,
+        "median": 8.021900177168957e-11,
+        "median_excluding_bound": 8.904142650249182e-11,
+        "scatter_dex": 0.46245406779482956,
+        "scatter_dex_excluding_bound": 0.3907480387461085,
+        "median_uncertainty_dex_excluding_bound": 0.09717540230634622
+      },
+      "a0_cost_of_fixing": {
+        "median_delta_chi2_per_dof": 1.209370145250712,
+        "fraction_costing_less_than_1_per_dof": 0.4742857142857143
+      }
+    },
+    "standard": {
+      "bookkeeping": {
+        "all": {
+          "n": 175,
+          "median_Ydisk": 0.5647903562379402,
+          "median_offset_dex": 0.052917268218344554,
+          "fraction_within": 0.2571428571428571
+        },
+        "excluding_bound": {
+          "n": 148,
+          "median_Ydisk": 0.6594445600587355,
+          "median_offset_dex": 0.12020786804018219,
+          "fraction_within": 0.30405405405405406
+        },
+        "n_at_bound": 27,
+        "fraction_at_bound": 0.15428571428571428
+      },
+      "n": 175,
+      "median_chi2_reduced": 2.925454735251286,
+      "p16_chi2_reduced": 0.7494551328141916,
+      "p84_chi2_reduced": 15.317289900904774,
+      "band_fractions": {
+        "acceptable": 0.37714285714285717,
+        "marginal": 0.2742857142857143,
+        "unacceptable": 0.3485714285714286
+      },
+      "median_Ydisk": 0.5647903562379402,
+      "fraction_Ydisk_at_bound": 0.15428571428571428,
+      "a0_scatter": {
+        "n": 175,
+        "n_at_bound": 14,
+        "fraction_at_bound": 0.08,
+        "median": 9.374357780042456e-11,
+        "median_excluding_bound": 1.0053715335281446e-10,
+        "scatter_dex": 0.428036941476678,
+        "scatter_dex_excluding_bound": 0.3402480414192113,
+        "median_uncertainty_dex_excluding_bound": 0.07164795635408916
+      },
+      "a0_cost_of_fixing": {
+        "median_delta_chi2_per_dof": 0.977749147613288,
+        "fraction_costing_less_than_1_per_dof": 0.5085714285714286
+      }
+    },
+    "rar": {
+      "bookkeeping": {
+        "all": {
+          "n": 175,
+          "median_Ydisk": 0.40755255997235074,
+          "median_offset_dex": -0.0887863789066769,
+          "fraction_within": 0.2342857142857143
+        },
+        "excluding_bound": {
+          "n": 145,
+          "median_Ydisk": 0.4827130964642923,
+          "median_offset_dex": -0.015280922536143382,
+          "fraction_within": 0.2827586206896552
+        },
+        "n_at_bound": 30,
+        "fraction_at_bound": 0.17142857142857143
+      },
+      "n": 175,
+      "median_chi2_reduced": 3.0804941775948236,
+      "p16_chi2_reduced": 0.7715759171655533,
+      "p84_chi2_reduced": 15.542661715159843,
+      "band_fractions": {
+        "acceptable": 0.37142857142857144,
+        "marginal": 0.26285714285714284,
+        "unacceptable": 0.3657142857142857
+      },
+      "median_Ydisk": 0.40755255997235074,
+      "fraction_Ydisk_at_bound": 0.17142857142857143,
+      "a0_scatter": {
+        "n": 175,
+        "n_at_bound": 15,
+        "fraction_at_bound": 0.08571428571428572,
+        "median": 7.634100912745791e-11,
+        "median_excluding_bound": 8.739335121763858e-11,
+        "scatter_dex": 0.45879026029321557,
+        "scatter_dex_excluding_bound": 0.3871849166581643,
+        "median_uncertainty_dex_excluding_bound": 0.09854658736837854
+      },
+      "a0_cost_of_fixing": {
+        "median_delta_chi2_per_dof": 1.0653424545266457,
+        "fraction_costing_less_than_1_per_dof": 0.4857142857142857
+      }
+    }
+  },
+  "spread_across_functions": {
+    "median_chi2_reduced": {
+      "min": 2.925454735251286,
+      "max": 3.1166283923961045,
+      "spread": 0.1911736571448186
+    },
+    "fraction_acceptable": {
+      "min": 0.37142857142857144,
+      "max": 0.37714285714285717,
+      "spread": 0.005714285714285727
+    },
+    "median_Ydisk": {
+      "min": 0.4030667570711965,
+      "max": 0.5647903562379402,
+      "spread": 0.16172359916674367
+    },
+    "a0_scatter_dex_excluding_bound": {
+      "min": 0.3402480414192113,
+      "max": 0.3907480387461085,
+      "spread": 0.050499997326897195
+    },
+    "a0_cost_median": {
+      "min": 0.977749147613288,
+      "max": 1.209370145250712,
+      "spread": 0.23162099763742394
+    },
+    "ml_offset_all_dex": {
+      "min": -0.09359302314124135,
+      "max": 0.052917268218344554,
+      "spread": 0.1465102913595859
+    },
+    "ml_offset_excluding_bound_dex": {
+      "min": -0.016933965813647034,
+      "max": 0.12020786804018219,
+      "spread": 0.13714183385382922
+    },
+    "ml_within_excluding_bound": {
+      "min": 0.2827586206896552,
+      "max": 0.30405405405405406,
+      "spread": 0.021295433364398875
+    }
+  }
+}

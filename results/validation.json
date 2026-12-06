@@ -1,0 +1,315 @@
+{
+  "seed": 20260820,
+  "n_recovery_per_model": 200,
+  "n_contamination_per_pair": 60,
+  "recovery": {
+    "baryons": {
+      "model": "baryons",
+      "n_synthetic": 200,
+      "n_converged": 200,
+      "fraction_with_bulge": 0.225,
+      "multistart_improved_fraction": 0.01,
+      "median_chi2_reduced": 0.8861542174446245,
+      "parameters": {
+        "Ybul": {
+          "n": 45,
+          "bias_dex": -0.0007393337119676602,
+          "scatter_dex": 0.048353983889084004,
+          "p16_dex": -0.03558450129489929,
+          "p84_dex": 0.061123466483268725,
+          "bound_hit_fraction": 0.02,
+          "bias_exceeds_scatter": false
+        },
+        "Ydisk": {
+          "n": 200,
+          "bias_dex": -0.0024426879563626547,
+          "scatter_dex": 0.03911306295460698,
+          "p16_dex": -0.03252836926331468,
+          "p84_dex": 0.045697756645899285,
+          "bound_hit_fraction": 0.045,
+          "bias_exceeds_scatter": false
+        }
+      },
+      "failed_parameters": []
+    },
+    "nfw": {
+      "model": "nfw",
+      "n_synthetic": 200,
+      "n_converged": 200,
+      "fraction_with_bulge": 0.19,
+      "multistart_improved_fraction": 0.18,
+      "median_chi2_reduced": 1.0169915588757594,
+      "parameters": {
+        "V200": {
+          "n": 200,
+          "bias_dex": 0.00464853172408719,
+          "scatter_dex": 0.1505299638283383,
+          "p16_dex": -0.10526591183692574,
+          "p84_dex": 0.19579401581975087,
+          "bound_hit_fraction": 0.125,
+          "bias_exceeds_scatter": false
+        },
+        "Ybul": {
+          "n": 38,
+          "bias_dex": -0.0026048984856148205,
+          "scatter_dex": 0.1418566807251169,
+          "p16_dex": -0.1596878806914898,
+          "p84_dex": 0.12402548075874402,
+          "bound_hit_fraction": 0.03,
+          "bias_exceeds_scatter": false
+        },
+        "Ydisk": {
+          "n": 200,
+          "bias_dex": -0.005534472624298528,
+          "scatter_dex": 0.41513503943081176,
+          "p16_dex": -0.6152063661298859,
+          "p84_dex": 0.2150637127317376,
+          "bound_hit_fraction": 0.3,
+          "bias_exceeds_scatter": false
+        },
+        "c": {
+          "n": 200,
+          "bias_dex": -0.004156186070089718,
+          "scatter_dex": 0.3039085090496466,
+          "p16_dex": -0.3250636851860294,
+          "p84_dex": 0.2827533329132638,
+          "bound_hit_fraction": 0.21,
+          "bias_exceeds_scatter": false
+        }
+      },
+      "failed_parameters": []
+    },
+    "burkert": {
+      "model": "burkert",
+      "n_synthetic": 200,
+      "n_converged": 200,
+      "fraction_with_bulge": 0.18,
+      "multistart_improved_fraction": 0.37,
+      "median_chi2_reduced": 1.0171245165248615,
+      "parameters": {
+        "Ybul": {
+          "n": 36,
+          "bias_dex": -0.0032027916693042058,
+          "scatter_dex": 0.046469764930787395,
+          "p16_dex": -0.060235511072058816,
+          "p84_dex": 0.032704018789515975,
+          "bound_hit_fraction": 0.015,
+          "bias_exceeds_scatter": false
+        },
+        "Ydisk": {
+          "n": 200,
+          "bias_dex": -0.015769291546731207,
+          "scatter_dex": 0.16517685640584023,
+          "p16_dex": -0.2831409769287716,
+          "p84_dex": 0.047212735882908835,
+          "bound_hit_fraction": 0.18,
+          "bias_exceeds_scatter": false
+        },
+        "r_core": {
+          "n": 200,
+          "bias_dex": -0.001364426797351194,
+          "scatter_dex": 0.5737508199842782,
+          "p16_dex": -0.6073055967552975,
+          "p84_dex": 0.5401960432132589,
+          "bound_hit_fraction": 0.185,
+          "bias_exceeds_scatter": false
+        },
+        "rho0": {
+          "n": 200,
+          "bias_dex": 0.04377188641917397,
+          "scatter_dex": 0.9954578293911452,
+          "p16_dex": -0.40951243676656657,
+          "p84_dex": 1.581403222015724,
+          "bound_hit_fraction": 0.19,
+          "bias_exceeds_scatter": false
+        }
+      },
+      "failed_parameters": []
+    },
+    "mond": {
+      "model": "mond",
+      "n_synthetic": 200,
+      "n_converged": 200,
+      "fraction_with_bulge": 0.22,
+      "multistart_improved_fraction": 0.0,
+      "median_chi2_reduced": 1.020460061346431,
+      "parameters": {
+        "Ybul": {
+          "n": 44,
+          "bias_dex": 0.006527562037824161,
+          "scatter_dex": 0.03399219560236578,
+          "p16_dex": -0.019856212706890513,
+          "p84_dex": 0.04812817849784105,
+          "bound_hit_fraction": 0.01,
+          "bias_exceeds_scatter": false
+        },
+        "Ydisk": {
+          "n": 200,
+          "bias_dex": -0.0003278249581147863,
+          "scatter_dex": 0.037869509077909494,
+          "p16_dex": -0.04184679904038088,
+          "p84_dex": 0.03389221911543811,
+          "bound_hit_fraction": 0.05,
+          "bias_exceeds_scatter": false
+        }
+      },
+      "failed_parameters": []
+    }
+  },
+  "contamination_matrix": {
+    "baryons": {
+      "baryons": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.0,
+        "p84_delta_chi2_per_dof": 0.0,
+        "median_chi2_reduced": 0.9339168785277403
+      },
+      "nfw": {
+        "n": 60,
+        "median_delta_chi2_per_dof": -0.0016491258090922465,
+        "p84_delta_chi2_per_dof": 0.08742105027011815,
+        "median_chi2_reduced": 1.1226124885025697
+      },
+      "burkert": {
+        "n": 60,
+        "median_delta_chi2_per_dof": -0.02416673480382449,
+        "p84_delta_chi2_per_dof": 2.4242581377039283e-06,
+        "median_chi2_reduced": 1.0382921917875894
+      },
+      "mond": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 26.271884313589485,
+        "p84_delta_chi2_per_dof": 231.9372554977184,
+        "median_chi2_reduced": 27.508398086834614
+      }
+    },
+    "nfw": {
+      "baryons": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 4.136253696038509,
+        "p84_delta_chi2_per_dof": 308.7857250817823,
+        "median_chi2_reduced": 5.034421905707408
+      },
+      "nfw": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.0,
+        "p84_delta_chi2_per_dof": 0.0,
+        "median_chi2_reduced": 1.0123356090901732
+      },
+      "burkert": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.001667031792497813,
+        "p84_delta_chi2_per_dof": 2.23538192928326,
+        "median_chi2_reduced": 1.2443845269150597
+      },
+      "mond": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 25.888062206437287,
+        "p84_delta_chi2_per_dof": 239.89642203016462,
+        "median_chi2_reduced": 26.807877056362553
+      }
+    },
+    "burkert": {
+      "baryons": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.26479709031006093,
+        "p84_delta_chi2_per_dof": 66.80774559947521,
+        "median_chi2_reduced": 1.3782720561552044
+      },
+      "nfw": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.07836046098033835,
+        "p84_delta_chi2_per_dof": 3.716943050744056,
+        "median_chi2_reduced": 1.3756450470148722
+      },
+      "burkert": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.0,
+        "p84_delta_chi2_per_dof": 0.0,
+        "median_chi2_reduced": 1.0473356332016115
+      },
+      "mond": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 26.45197467768744,
+        "p84_delta_chi2_per_dof": 236.6757411087624,
+        "median_chi2_reduced": 27.319542517624114
+      }
+    },
+    "mond": {
+      "baryons": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 14.198790883457693,
+        "p84_delta_chi2_per_dof": 108.92586659425693,
+        "median_chi2_reduced": 15.396052324232233
+      },
+      "nfw": {
+        "n": 60,
+        "median_delta_chi2_per_dof": -0.04435288171472339,
+        "p84_delta_chi2_per_dof": 0.12698796845071927,
+        "median_chi2_reduced": 1.0773225551551255
+      },
+      "burkert": {
+        "n": 60,
+        "median_delta_chi2_per_dof": -0.04998432535713803,
+        "p84_delta_chi2_per_dof": 0.22714196314502613,
+        "median_chi2_reduced": 1.1569282524608753
+      },
+      "mond": {
+        "n": 60,
+        "median_delta_chi2_per_dof": 0.0,
+        "p84_delta_chi2_per_dof": 0.0,
+        "median_chi2_reduced": 0.9961781542812984
+      }
+    }
+  },
+  "separability": {
+    "threshold_delta_chi2_per_dof": 1.0,
+    "indistinguishable_pairs": [
+      {
+        "generated_by": "baryons",
+        "fitted_by": "nfw",
+        "median_delta_chi2_per_dof": -0.0016491258090922465
+      },
+      {
+        "generated_by": "baryons",
+        "fitted_by": "burkert",
+        "median_delta_chi2_per_dof": -0.02416673480382449
+      },
+      {
+        "generated_by": "nfw",
+        "fitted_by": "burkert",
+        "median_delta_chi2_per_dof": 0.001667031792497813
+      },
+      {
+        "generated_by": "burkert",
+        "fitted_by": "baryons",
+        "median_delta_chi2_per_dof": 0.26479709031006093
+      },
+      {
+        "generated_by": "burkert",
+        "fitted_by": "nfw",
+        "median_delta_chi2_per_dof": 0.07836046098033835
+      },
+      {
+        "generated_by": "mond",
+        "fitted_by": "nfw",
+        "median_delta_chi2_per_dof": -0.04435288171472339
+      },
+      {
+        "generated_by": "mond",
+        "fitted_by": "burkert",
+        "median_delta_chi2_per_dof": -0.04998432535713803
+      }
+    ],
+    "reading": "A pair listed here is one where the wrong model fits the right model's synthetic data about as well as the right model does. Any real-data preference between such a pair is below the resolution of this dataset and the audit reports it as such (ANNAHMEN.md A10)."
+  },
+  "failure_condition": {
+    "rule": "METHODIK \u00a79: if for any parameter |bias| > scatter, that parameter's fitted values are reported for the real data with the measured bias attached in every table, and no conclusion in \u00a77.5 rests on it alone.",
+    "triggered": {
+      "baryons": [],
+      "nfw": [],
+      "burkert": [],
+      "mond": []
+    }
+  }
+}
