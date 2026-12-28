@@ -24,8 +24,8 @@ pip install -r requirements.txt
 
 Source data are fetched from their archives and are not redistributed here:
 
-- <http://astroweb.cwru.edu/SPARC/>: the SPARC rotation-curve catalogue, 175 galaxies
-- <https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/>: the same catalogue at VizieR, machine-readable, with its ReadMe
+- <https://astroweb.case.edu/SPARC/>: the SPARC rotation-curve catalogue, 175 galaxies
+- <https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/152/157>: the same catalogue at VizieR, machine-readable, with its ReadMe
 
 ## Criticism is welcome
 

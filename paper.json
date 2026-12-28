@@ -32,11 +32,11 @@
   "recompute": "Clone the repository and run python code/run_all.py. It fetches the SPARC catalogue from VizieR, checksums the data rows, refits all four models over the 175 galaxies and rewrites every table and figure of this paper from results/*.json. A rerun that disagrees with a published number is a bug and should be reported.",
   "data": [
     {
-      "url": "http://astroweb.cwru.edu/SPARC/",
+      "url": "https://astroweb.case.edu/SPARC/",
       "what": "the SPARC rotation-curve catalogue, 175 galaxies"
     },
     {
-      "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/",
+      "url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/152/157",
       "what": "the same catalogue at VizieR, machine-readable, with its ReadMe"
     }
   ],

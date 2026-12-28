@@ -40,9 +40,9 @@ provenance:
   human_review: true
 reproducibility:
   data:
-    - url: http://astroweb.cwru.edu/SPARC/
+    - url: https://astroweb.case.edu/SPARC/
       what: the SPARC rotation-curve catalogue, 175 galaxies
-    - url: https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/
+    - url: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/152/157
       what: the same catalogue at VizieR, machine-readable, with its ReadMe
   code:
     - url: https://github.com/Calculemus1685/t001-sparc-parameters
