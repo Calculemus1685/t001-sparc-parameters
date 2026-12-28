@@ -37,7 +37,7 @@ provenance:
     reproduced unrevised in the appendix. A separate automated referee that saw the draft
     alone rejected it four times and passed on the fifth; the objections and the
     revisions answering them are part of the record.
-  human_review: true
+  human_review: false
 reproducibility:
   data:
     - url: https://astroweb.case.edu/SPARC/
@@ -53,6 +53,7 @@ reproducibility:
     from VizieR, checksums the data rows, refits all four models over the 175 galaxies
     and rewrites every table and figure of this paper from results/*.json. A rerun that
     disagrees with a published number is a bug and should be reported.
+ethics: true
 ---
 
 # Summary in plain language
