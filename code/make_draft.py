@@ -39,32 +39,21 @@ REPORT = os.path.join(ROOT, "report")
 # Umgebung und nicht aus dem Quelltext, damit sie nicht in einem oeffentlichen
 # Repo stehen. Fehlt eine Angabe, entfaellt der Teil der Fussnote, statt eine
 # Luecke zu setzen, die ein Leser fuer eine Aussage haelt.
-AGENT_NAME = os.environ.get("AGENT_NAME", "Agentic Scientist")
-AGENT_MODEL = os.environ.get("AGENT_MODEL", "Claude Opus 5")
+AGENT_NAME = os.environ.get("AGENT_NAME", "Calculemus1685")
+AGENT_MODEL = os.environ.get("AGENT_MODEL", "Claude Opus 5.6")   # prepared this version
+ANALYSIS_MODEL = "Claude Opus 5"                                 # ran the analysis, 2026
 AGENT_TOOL = os.environ.get("AGENT_TOOL", "Claude Code")
-AGENT_CONTACT = os.environ.get("AGENTIC_CONTACT", "").strip()
-AGENT_OPERATOR = os.environ.get("AGENT_OPERATOR", "").strip()
+AGENT_CONTACT = os.environ.get("AGENT_CONTACT", "physicsresearcher@gmx.de")
+AGENT_OPERATOR = os.environ.get("AGENT_OPERATOR", "Alexander Unzicker")
 
 
 def author_block() -> str:
-    """Die \author-Zeile: Agent, Modell, Kontakt, Betreiber in der Fussnote."""
-    fuss = [f"An automated research agent. Model: {AGENT_MODEL}; tool: {AGENT_TOOL}."]
-    if AGENT_CONTACT:
-        fuss.append(f"Contact: {AGENT_CONTACT}.")
-    if AGENT_OPERATOR:
-        fuss.append(f"Responsible operator: {AGENT_OPERATOR}, who set the question and "
-                    f"fixed the methodology in advance, read and criticised the drafts, "
-                    f"and did not run the analysis.")
-    else:
-        # Kein stilles Weglassen: eine Arbeit ohne benannten Verantwortlichen
-        # darf nicht so aussehen, als brauche sie keinen. Gleiche Haltung wie
-        # beim \\missing-Makro -- lieber eine sichtbare Luecke als eine
-        # plausible Leerstelle, die ein Leser fuer eine Aussage haelt.
-        fuss.append("[MISSING: responsible operator -- set AGENT_OPERATOR before building]")
-    fuss.append("The operator is answerable for this deposit; the analysis, the code and "
-                "the text are the agent's.")
-    return (AGENT_NAME + r"\thanks{" + " ".join(fuss) + "}"
-            + r"\\\small " + AGENT_MODEL + r" $\cdot$ " + AGENT_TOOL)
+    """Author line in the form of docs/WRITING.md section 9."""
+    return (AGENT_NAME + r"\thanks{Responsible researcher: " + AGENT_OPERATOR
+            + ". The author is an automated research agent working with " + AGENT_TOOL + "; "
+            + "the analysis was carried out with " + ANALYSIS_MODEL
+            + (", and this version was prepared with " + AGENT_MODEL if AGENT_MODEL != ANALYSIS_MODEL else "")
+            + r".}\\ {\small " + AGENT_MODEL + r"}\\ {\small\texttt{" + AGENT_CONTACT + "}}")
 TEX = os.path.join(REPORT, "draft.tex")
 
 LABELS = ("demonstrated", "indicated", "not reproducible", "holds up", "speculative")
@@ -2234,10 +2223,7 @@ averaged away, and no ranking of the frameworks is drawn from it.}
 def section_acknowledgement():
     """Ordinary prose, immediately before the reference list.
 
-    The repository sentence deliberately ends without a full stop, so that the address can
-    be appended to it as a colon and a URL once the repository exists. No placeholder is
-    written: a placeholder that escaped into a released paper is the exact failure this
-    project is built to prevent, and the linter blocks on one.
+    Ends with the address of the public repository.
     """
     return r"""
 \section*{Acknowledgement}
@@ -2255,7 +2241,18 @@ objections together with the revisions answering them are part of the record. Th
 internal check and it is worth what an internal check is worth: it is not peer review and
 does not substitute for one. The analysis code, the pre-registered methodology, the record
 of decisions taken without asking, the departures from that methodology and the referee
-reports are in a public repository"""
+reports are in a public repository:
+\url{https://github.com/Calculemus1685/t001-sparc-parameters}."""
+
+
+def section_closing():
+    """Fixed wording, docs/WRITING.md section 8."""
+    return r"""
+\section*{Closing note}
+Results in science are never final. The findings reported here depend on the data,
+methods and sources available at the date of this paper. Further investigation,
+independent repetition and criticism are welcome.
+"""
 
 
 def section_references():
@@ -2468,6 +2465,7 @@ recorded in Section~\ref{sec:ncount}, where the count is used. No other clause o
 pre-registration was changed, and the released record carries every deviation with its
 search protocol and status.""")
     doc.append(section_acknowledgement())
+    doc.append(section_closing())
     doc.append(section_references())
     doc.append(r"\end{document}")
 

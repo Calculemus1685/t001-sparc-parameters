@@ -1,0 +1,67 @@
+{
+  "project": "T001 SPARC parameter audit",
+  "source_paper": {
+    "cite": "Lelli, McGaugh & Schombert 2016, AJ 152, 157",
+    "doi": "10.3847/0004-6256/152/6/157"
+  },
+  "cwru_host_answered": false,
+  "entries": [
+    {
+      "file": null,
+      "url": "http://astroweb.cwru.edu/SPARC/",
+      "retrieved_utc": "2026-08-20T22:07:02.524927+00:00",
+      "http_status": null,
+      "bytes": 0,
+      "sha256": null,
+      "note": "unreachable: URLError(ConnectionRefusedError(111, 'Connection refused'))"
+    },
+    {
+      "file": "data/raw/table1_vizier.tsv",
+      "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/AJ/152/157/table1&-out.all&-out.max=unlimited",
+      "retrieved_utc": "2026-08-20T22:07:04.318004+00:00",
+      "http_status": 200,
+      "bytes": 41864,
+      "sha256": "c4165b24ff1b53233d0746aa056eec30da2e247b2e4ac523bb13e7c78cbc18cc",
+      "sha256_data_rows": "5b42b1390cb06ce5483ca3c64daacdea06d599efe3025e66272a71e1be3676da",
+      "content_type": "text/tab-separated-values",
+      "last_modified": "",
+      "note": ""
+    },
+    {
+      "file": "data/raw/table2_vizier.tsv",
+      "url": "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/AJ/152/157/table2&-out.all&-out.max=unlimited",
+      "retrieved_utc": "2026-08-20T22:07:09.110665+00:00",
+      "http_status": 200,
+      "bytes": 294405,
+      "sha256": "91080aa0ca67ec2c8079652771988042500b3e2e706d365b4c17190cdfbfab35",
+      "sha256_data_rows": "a6334ca7a05baaf3265c2b98f3b5ad04cd603cd55ac2a7a80bd46232a877ed5d",
+      "content_type": "text/tab-separated-values",
+      "last_modified": "",
+      "note": ""
+    },
+    {
+      "file": "data/raw/ReadMe.txt",
+      "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/ReadMe",
+      "retrieved_utc": "2026-08-20T22:07:09.625404+00:00",
+      "http_status": 200,
+      "bytes": 11501,
+      "sha256": "cbc3830f34c0379135f494719e254af0a76f75fee9ebbfe78d2e655caaaf92d5",
+      "sha256_data_rows": "0efbdfe19028022387b81dee9a8588091b92ab4f843836cb85602cabaac336f5",
+      "content_type": "text/plain; charset=utf-8",
+      "last_modified": "Thu, 23 Feb 2017 17:05:25 GMT",
+      "note": ""
+    },
+    {
+      "file": "data/raw/refs.dat",
+      "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/refs.dat",
+      "retrieved_utc": "2026-08-20T22:07:10.269321+00:00",
+      "http_status": 200,
+      "bytes": 2999,
+      "sha256": "1b8435a083b63619b8e362df0ef105a1994c58c12665ea120fbfc27acbed1fa2",
+      "sha256_data_rows": "57c5608ff879f4e199fa7a7d99f69bfbaa7f40dcffbbee7f00d207254d3ae629",
+      "content_type": "text/plain; charset=utf-8",
+      "last_modified": "Mon, 13 Feb 2017 16:05:07 GMT",
+      "note": ""
+    }
+  ]
+}

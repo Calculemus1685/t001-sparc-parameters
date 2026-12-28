@@ -130,8 +130,27 @@ def main():
 
     for name, url in TARGETS.items():
         print(f"fetching {url}")
-        payload, status, headers = get(url)
-        record(entries, name, url, payload, status, headers)
+        note = ""
+        try:
+            payload, status, headers = get(url)
+        except Exception as exc:
+            # CDS answers 404 for everything during an outage (seen 2026-12-28). The two
+            # tables carry every number the fits use and are mirrored; ReadMe and refs.dat
+            # are documentation and are not.
+            if "vizier.cds.unistra.fr" not in url:
+                print(f"  not retrieved: {exc!r}")
+                entries.append({
+                    "file": None, "url": url,
+                    "retrieved_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                    "http_status": None, "bytes": 0, "sha256": None,
+                    "note": f"not retrieved: {exc!r}",
+                })
+                continue
+            note = f"mirror used, CDS failed: {exc!r}"
+            url = url.replace("vizier.cds.unistra.fr", "vizier.cfa.harvard.edu")
+            print(f"  CDS failed ({exc!r}); trying the mirror {url}")
+            payload, status, headers = get(url)
+        record(entries, name, url, payload, status, headers, note=note)
 
     out = {
         "project": "T001 SPARC parameter audit",

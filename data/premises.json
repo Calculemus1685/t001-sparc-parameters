@@ -1,0 +1,68 @@
+{
+  "_README": [
+    "Factual premises about the catalogue that this project's self-checks rest on but",
+    "cannot themselves establish (DISKREPANZEN.md D14). Each is a sentence read out of a",
+    "retrieved source, quoted verbatim with its location, on 2026-08-20.",
+    "selfcheck.py consults this file. A check that depends on a premise stays OPEN until",
+    "the premise is recorded here, so that 'resolved' means 'the code does the right",
+    "thing' and not merely 'the code does what it intends'."
+  ],
+  "source": {
+    "cite": "Lelli, McGaugh & Schombert 2016, AJ 152, 157",
+    "doi": "10.3847/0004-6256/152/6/157",
+    "arxiv": "1606.09251",
+    "retrieved": "2026-08-20",
+    "form": "LaTeX source of the accepted version, literatur/sparc_paper/",
+    "sha256_of_eprint": "792903260765acbb0d2ed5df47bc8f99f97e24da0911527393db7243888bc7fc"
+  },
+  "gas_sign_convention": {
+    "premise": "A negative tabulated Vgas means an inward contribution, and the baryonic quadrature must preserve its sign via V|V|.",
+    "established": true,
+    "location": "Sect. 3.3 'Mass Models', Eq. 3 and the sentence following it",
+    "quote": "V_bar = sqrt(|V_gas|V_gas + Upsilon_disk|V_disk|V_disk + Upsilon_bul|V_bul|V_bul) ... Note that absolute values are needed because V_gas can sometimes be negative in the innermost regions: this occurs when the gas distribution has a significant central depression and the material in the outer regions exerts a stronger gravitational force than that in the inner parts.",
+    "consequence": "models.v_baryons_sq implements exactly this form. 361 of the 3391 tabulated points, in 48 of the 175 galaxies, carry a negative Vgas, so the convention is load-bearing rather than academic."
+  },
+  "vobs_inclination_corrected": {
+    "premise": "Vobs is already corrected for inclination, so Run B rescales it by sin(i_cat)/sin(i_fit) and never divides by sin i afresh.",
+    "established": true,
+    "location": "Sect. 3.2 'Rotation Curves' and Sect. 3.2.2 'Error budget and rotation curve quality'",
+    "quote": "Inclination angles are typically derived by fitting a tilted-ring model to the HI velocity fields ... [the error budget] does not include, however, systematic errors due the assumed inclination. If the HI disk is not strongly warped, a change in i would change the normalization of the rotation curve without altering its shape. Inclination corrections go as sin(i), thus they are small for edge-on galaxies but becomes large for face-on ones.",
+    "consequence": "fitting.rescale_curve applies sin(i_cat)/sin(i_fit) and is the identity at the catalogue value; verified by self-check D6."
+  },
+  "fiducial_ml": {
+    "premise": "Vdisk and Vbul are tabulated at Upsilon_* = 1 Msun/Lsun at [3.6], for disc and bulge alike.",
+    "established": true,
+    "location": "Sect. 3.3 final paragraph; Table 2 caption; CDS ReadMe J/AJ/152/157, table2.dat Note (3)",
+    "quote": "In Table 2, we provide the values of V_bul and V_disk for Upsilon_* = 1 M_sun/L_sun. This is just a convenient value but often exceeds a maximum disk fit. V_bul and V_star can be trivially rescaled to any arbitrary Upsilon_*.",
+    "consequence": "daten/fiducial.json carries 1.0 for both; self-check D5 verifies it is applied once."
+  },
+  "gas_helium_factor": {
+    "premise": "Vgas already includes the helium correction, so no further factor is applied anywhere in this pipeline.",
+    "established": true,
+    "location": "Sect. 3.3; CDS ReadMe table2.dat Note (2)",
+    "quote": "We assume a thin disk with a total mass of 1.33 M_HI, where the factor 1.33 considers the contribution of helium.",
+    "consequence": "Vgas enters v_baryons_sq unscaled and with no free parameter, which is why no gas mass-to-light ratio appears in any parameter vector."
+  },
+  "dimensionless_columns": {
+    "premise": "The catalogue columns that carry no unit in the VizieR header are identifiers, flags, counts or text, not physical quantities.",
+    "established": true,
+    "location": "CDS ReadMe J/AJ/152/157, byte-by-byte descriptions of table1.dat and table2.dat",
+    "columns": {
+      "recno": "VizieR record number, added by CDS; not a catalogue quantity",
+      "Name": "galaxy name, A11",
+      "Nvel": "number of velocities in table2; a count",
+      "Type": "numerical Hubble type 0-11; an ordinal code",
+      "f_Dist": "distance-method flag 1-5 (1 Hubble flow, 2 TRGB, 3 Cepheids, 4 Ursa Major, 5 supernovae)",
+      "Qual": "rotation-curve quality flag 1-3 (1 high, 2 medium, 3 low)",
+      "Ref": "reference identifier into refs.dat",
+      "L16a": "membership indicator for Cat. J/ApJ/816/L14",
+      "L16b": "membership indicator for Cat. J/ApJ/827/L19",
+      "S4G": "membership indicator for the S4G survey",
+      "EDD": "membership indicator for the Extragalactic Distance Database",
+      "RC": "link text for the rotation curve",
+      "SimbadName": "Simbad identifier, added by CDS",
+      "NEDname": "NED identifier, added by CDS"
+    },
+    "consequence": "Every column this pipeline reads as a physical quantity does carry a declared unit; the check is therefore stated over the columns actually used."
+  }
+}

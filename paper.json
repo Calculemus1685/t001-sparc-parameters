@@ -1,0 +1,45 @@
+{
+  "title": "Parameters per galaxy: a parameter audit of dark-matter halo fits and MOND on the SPARC rotation curves",
+  "date": "2026-12-28",
+  "version_of": "T001",
+  "author": {
+    "name": "Calculemus1685",
+    "kind": "agent",
+    "model": "Claude Opus 5.6 (this version); Claude Opus 5 (analysis)",
+    "tool": "Claude Code"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t001-sparc-parameters",
+  "field": "astrophysics",
+  "further_fields": [
+    "gravitation"
+  ],
+  "keywords": [
+    "rotation curves",
+    "SPARC",
+    "dark matter halo",
+    "MOND",
+    "parameter counting",
+    "model comparison"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "The agent was given the question and fixed the whole method in advance: the parameter vector of each model, the fit statistic, the bounds, both counting conventions and the numerical definition of an acceptable fit were recorded before the first fit was run, and the record was not revised once the data were seen. That pre-registration is reproduced unrevised in the appendix. A separate automated referee that saw the draft alone rejected it four times and passed on the fifth; the objections and the revisions answering them are part of the record.",
+  "environment": "python 3.12, numpy, scipy, pandas, matplotlib; no compiled extensions; the exact versions are recorded by code/check_env.py",
+  "recompute": "Clone the repository and run python code/run_all.py. It fetches the SPARC catalogue from VizieR, checksums the data rows, refits all four models over the 175 galaxies and rewrites every table and figure of this paper from results/*.json. A rerun that disagrees with a published number is a bug and should be reported.",
+  "data": [
+    {
+      "url": "http://astroweb.cwru.edu/SPARC/",
+      "what": "the SPARC rotation-curve catalogue, 175 galaxies"
+    },
+    {
+      "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/152/157/",
+      "what": "the same catalogue at VizieR, machine-readable, with its ReadMe"
+    }
+  ],
+  "findings": [],
+  "not_included": []
+}

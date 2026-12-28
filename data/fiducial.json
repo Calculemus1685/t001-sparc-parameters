@@ -1,0 +1,23 @@
+{
+  "_README": [
+    "Read from Lelli, McGaugh & Schombert 2016, AJ 152, 157 (DOI 10.3847/0004-6256/152/6/157),",
+    "arXiv:1606.09251, retrieved 2026-08-20 as LaTeX source (literatur/sparc_paper/).",
+    "Three independent statements in the retrieved material agree:",
+    "  1. Sect. 3.3 'Mass Models', final paragraph: 'In Table 2, we provide the values of",
+    "     V_bul and V_disk for Upsilon_* = 1 M_sun/L_sun. This is just a convenient value",
+    "     but often exceeds a maximum disk fit.'",
+    "  2. Table 2 (Mass Model for UGCA 442) caption: 'V_disk and V_bul are given for",
+    "     Upsilon_* = 1 M_sun/L_sun.'",
+    "  3. CDS ReadMe for J/AJ/152/157, byte-by-byte description of table2.dat, Note (3):",
+    "     'Vdisk and Vbul are given for M/L=1 M_sun/L_sun at [3.6].'",
+    "The disc and bulge fiducials are therefore equal and both are 1.0. The paper's own",
+    "analysis adopts Upsilon_bul = 1.4 Upsilon_disk as a *prior on the fitted value*",
+    "(Sect. 4.1, after Schombert & McGaugh 2014); that is a modelling choice about the",
+    "fitted ratio, NOT the tabulation fiducial, and it is not applied here. This project",
+    "fits Ydisk and Ybul independently and counts both (METHODIK.md Sect. 2)."
+  ],
+  "Ydisk_fid": 1.0,
+  "Ybul_fid": 1.0,
+  "band": "3.6um",
+  "source": "Lelli, McGaugh & Schombert 2016, AJ 152, 157, Sect. 3.3 and Table 2 caption (arXiv:1606.09251, retrieved 2026-08-20); confirmed by CDS ReadMe J/AJ/152/157 table2.dat Note (3), sha256 cbc3830f34c03791..."
+}

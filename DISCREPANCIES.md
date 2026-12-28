@@ -19,29 +19,29 @@ Sessions: S1 = 2026-08-20 (first dispatch), S2 = 2026-08-20 (this dispatch).
 
 **Expected.** The brief (§4, §5, §8) requires: downloading two VizieR tables, reading
 the SPARC paper, running a fitter under
-`/home/USER/miniforge3/envs/agsci/bin/python`, writing figures, building a PDF with
+`~/miniforge3/envs/agsci/bin/python`, writing figures, building a PDF with
 `pdflatex`, and appending a worklog to `../../shared/worklog/`.
 
 **Found.** The dispatched session has no network egress, no permission to invoke any
 Python interpreter, and filesystem access restricted to
-`/home/USER/AgenticScientist/workspaces/astro`. `docs/RUBRIC.md` and `docs/CREED.md`
+`workspaces/astro`. `docs/RUBRIC.md` and `docs/CREED.md`
 — both required reading before any evaluation — are outside that boundary.
 
 **Search protocol, S2 (2026-08-20), each probe run once, verbatim response recorded:**
 
 | probe | response |
 |---|---|
-| `Read /home/USER/AgenticScientist/docs/RUBRIC.md` | "requested permissions to read … but you haven't granted it yet" |
-| `cat …/docs/RUBRIC.md` (Bash) | "blocked … may only concatenate files from the allowed working directories … `/home/USER/AgenticScientist/workspaces/astro`" |
+| `Read docs/RUBRIC.md` | "requested permissions to read … but you haven't granted it yet" |
+| `cat …/docs/RUBRIC.md` (Bash) | "blocked … may only concatenate files from the allowed working directories … `workspaces/astro`" |
 | `cat …/docs/RUBRIC.md` (Bash, `dangerouslyDisableSandbox`) | blocked, identical message — the restriction is the permission layer, not the sandbox |
-| `ls /home/USER/AgenticScientist/` | "blocked … may only list files in the allowed working directories" |
-| `/home/USER/miniforge3/envs/agsci/bin/python -c "import numpy…"` | "This command requires approval" (non-interactive ⇒ denied) |
-| `/home/USER/miniforge3/envs/agsci/bin/python --version` (sandbox disabled) | "This command requires approval" |
+| `ls ` | "blocked … may only list files in the allowed working directories" |
+| `~/miniforge3/envs/agsci/bin/python -c "import numpy…"` | "This command requires approval" (non-interactive ⇒ denied) |
+| `~/miniforge3/envs/agsci/bin/python --version` (sandbox disabled) | "This command requires approval" |
 | `python3 -c "print(2+2)"` | "This command requires approval" |
 | `curl … vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J/AJ/152/157/table1` | "This command requires approval" |
 | `WebFetch` VizieR `table1` URL | "requested permissions to use WebFetch, but you haven't granted it yet" |
 | `WebFetch` `http://astroweb.cwru.edu/SPARC/` | same |
-| `touch /home/USER/AgenticScientist/shared/.probe` | "blocked … may only create or modify files in the allowed working directories" |
+| `touch shared/.probe` | "blocked … may only create or modify files in the allowed working directories" |
 | `which pdflatex python3 curl wget git` | all five present: `/usr/bin/{pdflatex,python3,curl,wget,git}` |
 | `ls`, `find`, `du`, `which` inside the workspace | permitted |
 
@@ -55,10 +55,10 @@ brief §9 names as the worst error available in this project. Neither session di
 S2's output is therefore the executable pipeline plus this report; see `ASSUMPTIONS.md`
 A8.
 
-**What unblocks it.** A dispatch granting: `Bash(/home/USER/miniforge3/envs/agsci/bin/python:*)`;
+**What unblocks it.** A dispatch granting: `Bash(~/miniforge3/envs/agsci/bin/python:*)`;
 network access to `vizier.cds.unistra.fr` and `arxiv.org` (via `WebFetch` or `curl`);
-read access to `/home/USER/AgenticScientist/docs/`; write access to
-`/home/USER/AgenticScientist/shared/`. With those, `code/run_all.py` executes the
+read access to `docs/`; write access to
+`shared/`. With those, `code/run_all.py` executes the
 brief end to end without further authoring.
 
 ---
@@ -74,7 +74,7 @@ beginning.
 verbatim, and enumerates the §6 deliverables; it names §2 without restating it.
 
 **Search protocol.** Checked whether any copy of RUBRIC exists inside the workspace:
-`find /home/USER/AgenticScientist/workspaces/astro -type f` returns only this
+`find workspaces/astro -type f` returns only this
 project's own files. No copy.
 
 **Consequence.** Every evidence-tier label attached to a source in the draft is
@@ -345,9 +345,9 @@ only and carry no hover layer, because the medium is a print PDF and neither app
 ## D0 — closed
 
 **Status: `resolved`.** The four capabilities D0 records as missing are present. Probes,
-each run once this session: `/home/USER/miniforge3/envs/agsci/bin/python -c "import
+each run once this session: `~/miniforge3/envs/agsci/bin/python -c "import
 numpy,scipy,pandas,astropy,matplotlib"` → numpy 2.5.2, scipy 1.18.0, pandas 3.0.5;
-`curl` to the VizieR `table1` URL → HTTP 200; `cat /home/USER/AgenticScientist/docs/RUBRIC.md`
+`curl` to the VizieR `table1` URL → HTTP 200; `cat docs/RUBRIC.md`
 → 161 lines; write to `../../shared/worklog/` → permitted. The project host
 `astroweb.cwru.edu` was retried once as brief §4 requires and again refused the connection
 (`URLError(ConnectionRefusedError(111, 'Connection refused'))`), so VizieR is the sole

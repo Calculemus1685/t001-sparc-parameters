@@ -1,0 +1,107 @@
+{
+  "_README": [
+    "Every value here was read from a source retrieved on 2026-08-20 and stored under",
+    "literatur/. None is supplied from memory (ANNAHMEN.md A8 rule 2, brief 9).",
+    "'tier' is the RUBRIC 2 evidence tier, now assigned: DISKREPANZEN.md D1 is closed",
+    "because docs/RUBRIC.md became readable to this session (D17)."
+  ],
+  "a0": {
+    "_what_this_is": "MOND acceleration scale, m/s^2.",
+    "value": 1.2e-10,
+    "unit": "m s^-2",
+    "source": "Begeman, Broeils & Sanders 1991, MNRAS 249, 523 (DOI 10.1093/mnras/249.3.523), retrieved and read 2026-09-05. §4.3, p. 529: fitting the mass-to-light ratio and a0 separately in each of their 10 galaxies gives 'the mean value of a0 is 1.35 and the dispersion is 0.51' in units of 1e-8 cm/s^2, with a total range of a factor of 3; 'Leaving this galaxy out of the sample' -- NGC 2841, the most discrepant, about a factor 2 above the average -- 'the mean is reduced to 1.21 with a dispersion of 0.27 (about 22 per cent) and a range of variation of a factor of 2. It is this mean value excluding the most discrepant case that is used in the fixed a0 models.' §4.2, p. 528 confirms the one-parameter fits use 'a0 (1.21 in units of 1e-8 cm s^-2)'. 1.21e-8 cm/s^2 = 1.21e-10 m/s^2, quoted here as 1.2e-10.",
+    "doi": "10.1093/mnras/249.3.523",
+    "retrieved": "2026-09-05",
+    "tier": "E3",
+    "_tier_note": "E3: a0 exists as a parameter within the model under test and was obtained by fitting rotation curves.",
+    "_independence": "EXTERNAL to SPARC. BBS91 predates SPARC and used 10 galaxies from Begeman's thesis. This is the reason this value, and not the SPARC-derived one below, is used for run M-1.",
+    "_cross_check": "McGaugh, Lelli & Schombert 2016, PRL 117, 201101 (arXiv:1609.05917, retrieved 2026-08-20) fit the radial acceleration relation to ~2700 points in 153 SPARC galaxies and obtain a0 = 1.20 +/- 0.02 (random) +/- 0.24 (systematic) x 10^-10 m/s^2 for their adopted M/L. It agrees with the BBS91 value well inside that paper's own 22 per cent galaxy-to-galaxy dispersion, but it is derived from THIS dataset and so cannot serve as an external constraint on fits to it (RUBRIC 3, circularity). It is recorded here as a comparison, not used as an input.",
+    "_dispersion": {
+      "value_dex": 0.087,
+      "value_percent": 22,
+      "n_galaxies": 9,
+      "note": "The quoted value is a mean over nine galaxies after excluding one outlier, and it carries a galaxy-to-galaxy dispersion of 22 per cent, i.e. 0.09 dex. Over all ten galaxies the mean is 1.35 with a dispersion of 0.51, i.e. 38 per cent or 0.14 dex. The draft treats the value as fixed but quotes the dispersion wherever the value is used or compared against."
+    },
+    "_interpolating_function": "Derived under the STANDARD interpolating function. BBS91 eq. (5), p. 526: 'Following Kent (1987) and Milgrom (1988) we take mu(x) = x(1+x^2)^(-1/2).' The primary run of this paper uses the simple function mu(x) = x/(1+x), so the fixed a0 comes from a fit made under a different member of the function family. Reported as an unstated assumption made explicit, not as an error."
+  },
+  "H0": {
+    "_what_this_is": "Hubble constant, km/s/kpc. Sets the virial radius in the NFW fit, via r200 = V200/(10 H0), i.e. the 200x-critical-density convention.",
+    "value": 0.073,
+    "unit": "km s^-1 kpc^-1",
+    "source": "Lelli, McGaugh & Schombert 2016, AJ 152, 157, §2.2: 'We assume H_0 = 73 km/s/Mpc' for the Hubble-flow distances of 97 of the 175 galaxies (arXiv:1606.09251, retrieved 2026-08-20). 73 km/s/Mpc = 0.073 km/s/kpc.",
+    "doi": "10.3847/0004-6256/152/6/157",
+    "retrieved": "2026-08-20",
+    "tier": "E2",
+    "_virial_convention": "200 x critical density. models.v_nfw_sq uses r200 = V200/(10 H0), which is algebraically equivalent to M200 = (4/3) pi r200^3 * 200 * rho_crit with rho_crit = 3 H0^2/(8 pi G). Verified by code/test_pipeline.py t_nfw_virial.",
+    "_why_this_value": "It is the H0 that already sets the SPARC distance scale, so the halo definition and the data are on one scale. A different H0 would rescale every fitted (V200, c). Note that the concentration-mass relation below was derived in a cosmology with h = 0.671; that mismatch is carried explicitly through the pivot mass and is discussed in the draft rather than averaged away.",
+    "_second_h_warning": "TWO Hubble constants enter the NFW analysis and they are not the same number. This one, h = 0.73, is SPARC's own assumption and sets the distance scale of the data and the virial radius of every fitted halo. The concentration-mass relation below was derived in a simulation with h = 0.671, and its pivot mass is quoted in units of 1e12 h^-1 Msun, so converting that pivot to Msun uses 0.671 and not 0.73. Each source is therefore used with its own h, which is the correct treatment for each taken separately, but it does mean the comparison in the effective-count section places fitted halos defined with one h against a relation calibrated with another. The offset this induces in the pivot is log10(0.73/0.671) = 0.037 dex, small against the 0.11 dex published scatter of the relation and far smaller than the 0.19 dex median deviation actually found, so it does not affect the conclusion; it is recorded because it is a real inconsistency and not an approximation anyone chose."
+  },
+  "sps_ml_36um": {
+    "_what_this_is": "Stellar-population-synthesis mass-to-light ratio at 3.6 um for disc and bulge, with the band width used for the METHODIK 7.5 comparison.",
+    "value": {
+      "disk": 0.5,
+      "bulge": 0.7,
+      "scatter_dex": 0.1
+    },
+    "unit": "Msun/Lsun at 3.6 um; scatter in dex",
+    "source": "Centres: the canonical SPS values adopted by the SPARC literature, Schombert, McGaugh & Lelli 2022, AJ 163, 154 (arXiv:2202.02290, retrieved 2026-08-20), §7: 'The original bTF ... used an Upsilon_* of 0.5 for disks and 0.7 for bulges'; the 0.7 bulge value is also the 'canonical value' named in their §6. Band half-width 0.10 dex: Lelli, McGaugh & Schombert 2016, §4.1 (arXiv:1606.09251), states that SPS models 'find mean values between ~0.6 and ~0.8 Msun/Lsun in the K-band (~0.4 to ~0.6 Msun/Lsun at [3.6]) depending on the model and IMF'; 0.4 to 0.6 about 0.5 is -0.097 to +0.079 dex, i.e. +/-0.10 dex to the stated precision.",
+    "doi": "10.3847/1538-3881/ac5249",
+    "retrieved": "2026-08-20",
+    "tier": "E3",
+    "_tier_note": "E3: the normalisation of Upsilon_* is set by an assumed IMF and star-formation history and exists only within the SPS model. The factor ~2.5 tension with the DiskMass Survey result (~0.2 at [3.6], Lelli+2016 §4.1) is the direct symptom of that model dependence.",
+    "_band_choice_is_a_decision": "See ANNAHMEN.md A16. The half-width is the SPS model-and-IMF spread, NOT the much narrower intrinsic dispersion of 0.05 dex that Schombert+2022 §5 quotes for a single prescription ('approximately 0.06 at 3.6um (0.05 dex in log M_*)'). Using 0.05 dex would make the pre-registered test fail for every model alike and measure the prescription, not the fits. The revised disc mean of Schombert+2022 (0.41, their Fig. 8 caption) lies at -0.086 dex from 0.5, i.e. inside the adopted band.",
+    "_also_note": "SPARC's own analysis adopts Upsilon_bul = 1.4 Upsilon_disk (Lelli+2016 §4.1, after Schombert & McGaugh 2014); 0.7/0.5 = 1.4, so the two centres here are consistent with that ratio. This project does NOT impose the ratio in its fits."
+  },
+  "concentration_mass": {
+    "_what_this_is": "Cosmological concentration-mass relation c200(M200) at z=0 for NFW haloes, and its intrinsic scatter. Applied AFTER fitting only (METHODIK 4).",
+    "value": {
+      "a": 0.905,
+      "b": -0.101,
+      "pivot": 12.173178,
+      "scatter_dex": 0.11
+    },
+    "unit": "dimensionless; M200 in Msun; scatter in dex",
+    "source": "Dutton & Maccio 2014, MNRAS 441, 3359 (arXiv:1402.7073, retrieved 2026-08-20), their Eq. 8 and Table 3 row 'NFW, Delta=200, z=0.0': log10 c200 = 0.905 - 0.101 log10(M200/[1e12 h^-1 Msun]), with a = 0.905 +/- 0.001 and b = -0.101 +/- 0.001; and §4: 'the distribution of concentrations around the mean concentration-mass relation is well described by a log-normal with an intrinsic scatter of 0.11 dex'.",
+    "doi": "10.1093/mnras/stu742",
+    "retrieved": "2026-08-20",
+    "tier": "E4",
+    "_tier_note": "E4: measured from N-body simulations, in a fixed cosmology.",
+    "_pivot_derivation": "Their pivot is 1e12 h^-1 Msun with h = 0.671 (their Table 1, 'Planck' row: Omega_m = 0.3175, h = 0.671, sigma_8 = 0.8344). 1e12/0.671 = 1.4903e12 Msun, log10 = 12.173178. This module evaluates log10 c = a + b*(log10 M200 - pivot) with M200 in Msun, which is then algebraically identical to their equation.",
+    "_convention_match": "Delta = 200 with respect to the CRITICAL density, matching models.v_nfw_sq. Checked against their Table 3 column 'Delta'.",
+    "_h_provenance": "h = 0.671 is read from Dutton & Maccio 2014 Table 1, row 'Planck': Omega_m = 0.3175, h = 0.671, sigma_8 = 0.8344, n = 0.9624, Omega_b = 0.0490. The pivot recorded here, 12.173178, is log10(1e12 / 0.671). Retrieved 2026-08-20 with the rest of that paper."
+  },
+  "halo_stellar_mass": {
+    "_what_this_is": "Abundance-matching stellar-mass--halo-mass relation at z=0 and its intrinsic scatter. Second, independent external constraint on the NFW fits.",
+    "value": {
+      "form": "moster2013",
+      "log10_M1": 11.59,
+      "N": 0.0351,
+      "beta": 1.376,
+      "gamma": 0.608,
+      "scatter_dex": 0.15
+    },
+    "unit": "M1 in log10 Msun; N, beta, gamma dimensionless; scatter in dex on log10 m_*",
+    "source": "Moster, Naab & White 2013, MNRAS 428, 3121 (arXiv:1205.5807, retrieved 2026-08-20). Functional form their Eq. 2: m/M = 2 N [ (M/M1)^-beta + (M/M1)^gamma ]^-1. Redshift-dependent parameters their Table 1 ('Fitting results for the redshift-dependent stellar-to-halo mass relationship'), best-fit row: M_10 = 11.590, N_10 = 0.0351, beta_10 = 1.376, gamma_10 = 0.608; at z = 0 the expansion factor a = 1 so each parameter equals its X_10 value. Intrinsic scatter their §3.1: 'we draw a stellar mass m from a lognormal distribution ... with a scatter of sigma_m(log m) = 0.15'.",
+    "doi": "10.1093/mnras/sts261",
+    "retrieved": "2026-08-20",
+    "tier": "E4",
+    "_tier_note": "E4: abundance matching onto the Millennium simulations, tuned to reproduce observed stellar mass functions.",
+    "_convention_match": "CRITICAL. Their §2.1 states: 'The virial radius and mass of the main haloes are determined with a spherical overdensity criterion: the density inside a sphere centered on the most bound particle is required to be equal to 200 times the critical value.' Their M_vir is therefore M200c, the same mass definition as models.v_nfw_sq, and NO mass-definition conversion is applied. Table 1 note: 'All masses are in units of Msun' (no h).",
+    "_parameterisation_note": "This is a double power law, not the linear log-log form the original template assumed. effective.nfw_halo_stellar_mass was extended to evaluate it; see DISKREPANZEN.md D19."
+  },
+  "burkert_surface_density": {
+    "_what_this_is": "Published central-surface-density relation for cored haloes: mu_0D = rho0 * r_core is approximately constant.",
+    "value": {
+      "log_sigma0": 2.15,
+      "scatter_dex": 0.2
+    },
+    "unit": "log10(Msun/pc^2); scatter in dex",
+    "source": "Donato et al. 2009, MNRAS 397, 1169 (arXiv:0904.4054, retrieved 2026-08-20), abstract: 'we find that log mu_0D = 2.15 +/- 0.2, in units of log(Msun pc^-2)', where mu_0D == r_0 rho_0 for the halo core radius and central density, from co-added rotation curves of ~1000 spirals, individual mass models, and galaxy-galaxy weak lensing.",
+    "doi": "10.1111/j.1365-2966.2009.15004.x",
+    "retrieved": "2026-08-20",
+    "tier": "E3",
+    "_tier_note": "E3: rho_0 and r_0 exist only as parameters of an assumed cored halo profile fitted to the data.",
+    "_profile_match": "Quoted for the Burkert profile, which is the profile this project fits (ANNAHMEN.md A3). Their §2 gives the offsets to other cored profiles: log mu_0D(Burkert) = log mu_0D(DiPaolo/isothermal variants) + 0.24 = log mu_0D(S) + 0.1, so the value is NOT transferable to the pseudo-isothermal variant without that shift.",
+    "_unit_check": "effective.burkert_surface_density computes rho0 [Msun/pc^3] * r_core [kpc] * 1e3 -> Msun/pc^2, since 1 kpc = 1e3 pc. Matches the units of the quoted constant."
+  }
+}

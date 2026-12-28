@@ -11,7 +11,7 @@ Append-only. Session of 2026-08-20.
 VizieR, read the SPARC paper, run the fitter, build the PDF?
 
 **Assumption made.** No. This session has: file read/write/edit restricted to
-`/home/USER/AgenticScientist/workspaces/astro`; a Bash allowlist that permits
+`workspaces/astro`; a Bash allowlist that permits
 `ls`, `mkdir`, `echo`, `cat` (inside the workspace) and `which`/`pdflatex --version`,
 but **denies any Python interpreter invocation and any network egress**; and denies
 `WebFetch` and `WebSearch`. I therefore assume T001 cannot be *executed* here and that
@@ -22,11 +22,11 @@ Probes run, all on 2026-08-20, with the exact response received:
 
 | probe | result |
 |---|---|
-| `Read /home/USER/AgenticScientist/docs/RUBRIC.md` | denied (outside allowed working directory) |
+| `Read docs/RUBRIC.md` | denied (outside allowed working directory) |
 | `Read .../docs/CREED.md` | denied (same) |
 | `cat .../docs/RUBRIC.md` (Bash, sandbox disabled) | blocked |
 | `ls .../docs/` | blocked |
-| `/home/USER/miniforge3/envs/agsci/bin/python --version` | "requires approval" → denied |
+| `~/miniforge3/envs/agsci/bin/python --version` | "requires approval" → denied |
 | `python3 -c "print('hello')"` | denied |
 | `curl` to the VizieR `table1` URL | denied |
 | `WebFetch` `http://astroweb.cwru.edu/SPARC/` | denied |
@@ -46,9 +46,9 @@ outcome than an empty one, and it would be undetectable downstream. The brief's
 license fabrication.
 
 **Consequence if wrong.** If the denials are a per-session configuration artefact
-rather than a standing policy, then a rerun with `Bash(/home/USER/miniforge3/envs/agsci/bin/python:*)`,
+rather than a standing policy, then a rerun with `Bash(~/miniforge3/envs/agsci/bin/python:*)`,
 network access to `vizier.cds.unistra.fr` and `arxiv.org`, and read access to
-`/home/USER/AgenticScientist/docs/` and `/home/USER/AgenticScientist/shared/`
+`docs/` and `shared/`
 executes the brief unchanged. Nothing written in this session would need to be
 retracted: `METHOD.md` is a pre-registration that is *supposed* to exist before the
 first fit, and the code in `code/` is schema-independent. The cost of my being wrong
