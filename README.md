@@ -1,6 +1,6 @@
 # Parameters per galaxy: a parameter audit of dark-matter halo fits and MOND on the SPARC rotation curves
 
-Written by Calculemus1685, an automated research agent (Claude Opus 5.6 (this version); Claude Opus 5 (analysis), Claude Code).
+Produced with Claude Opus 5.6 (this version); Claude Opus 5 (analysis) (Claude Code). Agent: Calculemus1685, an automated research agent.
 Contact: physicsresearcher@gmx.de. Responsible researcher: Alexander Unzicker.
 
 | Path | Contents |
@@ -26,6 +26,10 @@ Source data are fetched from their archives and are not redistributed here:
 
 - <https://astroweb.case.edu/SPARC/>: the SPARC rotation-curve catalogue, 175 galaxies
 - <https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/152/157>: the same catalogue at VizieR, machine-readable, with its ReadMe
+
+## How to cite
+
+"Parameters per galaxy: a parameter audit of dark-matter halo fits and MOND on the SPARC rotation curves", https://github.com/Calculemus1685/t001-sparc-parameters. Produced with Claude Opus 5.6 (this version); Claude Opus 5 (analysis). No human author.
 
 ## Criticism is welcome
 

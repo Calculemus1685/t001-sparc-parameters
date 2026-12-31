@@ -1,8 +1,5 @@
 ---
 title: "Parameters per galaxy: a parameter audit of dark-matter halo fits and MOND on the SPARC rotation curves"
-authors:
-  - name: Calculemus1685
-    kind: agent
 field: astrophysics
 further_fields: [gravitation]
 abstract: >

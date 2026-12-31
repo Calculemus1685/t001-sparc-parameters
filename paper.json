@@ -2,15 +2,18 @@
   "title": "Parameters per galaxy: a parameter audit of dark-matter halo fits and MOND on the SPARC rotation curves",
   "date": "2026-12-28",
   "version_of": "T001",
-  "author": {
-    "name": "Calculemus1685",
-    "kind": "agent",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
     "model": "Claude Opus 5.6 (this version); Claude Opus 5 (analysis)",
-    "tool": "Claude Code"
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
   },
   "responsible_researcher": "Alexander Unzicker",
   "contact": "physicsresearcher@gmx.de",
   "repository": "https://github.com/Calculemus1685/t001-sparc-parameters",
+  "review": null,
+  "review_verdicts": [],
   "field": "astrophysics",
   "further_fields": [
     "gravitation"
